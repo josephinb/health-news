@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-04T22:15:45.933940+00:00",
+  "generated_at": "2026-12-05T05:31:47.975884+00:00",
   "window_days": 42,
-  "count": 307,
+  "count": 299,
   "items": [
+    {
+      "title": "Gesundheit: Krafttraining vor Krebs-OP: Studie soll Nutzen klären - DIE ZEIT",
+      "summary_de": "Gesundheit: Krafttraining vor Krebs-OP: Studie soll Nutzen klären &nbsp;&nbsp; DIE ZEIT",
+      "source_name": "\"site:zeit.de gesundheit\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXE1RWZfaldlZ1duaDFjNlYtblY0ekFMc292TzJ3Q21iR1ZUNnJoeG4ybGNKeXJJZTJrLU1jQ3o0OHo5THpYd0lkVnRkTC1GVjM4cV9ybVdtejJfT2M3WS14cE1VeWlMNnJ6X1NMQ3pMMnZfNEhyWjdWV1VZdEFzT05teUFYaFVtejJQeEFYaEc5TEU?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-05T03:00:27+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
     {
       "title": "3.000 Betonmischer und höchste Ansprüche: Wie eine neue Uni-Klinik entsteht - tagesschau.de",
       "summary_de": "3.000 Betonmischer und höchste Ansprüche: Wie eine neue Uni-Klinik entsteht &nbsp;&nbsp; tagesschau.de",
@@ -29,6 +39,16 @@
       "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
       "source_url": "https://www.pharmazeutische-zeitung.de/neues-wirkprinzip-in-phase-iii-172483/",
       "published_at": "2026-12-04T17:00:00+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Zu einem Lieferengpass gibt es eine neue Mitteilung:",
+      "summary_de": "Typ: Endemeldung Arzneimittel: Semglee 100 Einheiten/ml Injektionsl&#246;sung in Fertigpen - OP(5x3ml) pU: Biosimilar Collaborations Ireland Limited",
+      "source_name": "RSS-Feed BfArM/PEI(ohne Humanimpfstoffe): Lieferengpassmeldungen",
+      "source_url": "https://anwendungen.pharmnet-bund.de/lieferengpassmeldungen/faces/public/meldungen.xhtml",
+      "published_at": "2026-12-04T16:10:07+00:00",
       "category": "Wirtschaft",
       "tags": [],
       "type": "News"
@@ -130,16 +150,6 @@
       "source_url": "https://www.gov.uk/government/publications/marketing-authorisations-granted-in-2026",
       "published_at": "2026-12-04T14:47:11+00:00",
       "category": "Europa",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Zu einem Lieferengpass gibt es eine neue Mitteilung:",
-      "summary_de": "Typ: Erstmeldung Arzneimittel: BeneFIX pU: Pfizer Europe MA EEIG",
-      "source_name": "RSS-Feed BfArM/PEI(ohne Humanimpfstoffe): Lieferengpassmeldungen",
-      "source_url": "https://anwendungen.pharmnet-bund.de/lieferengpassmeldungen/faces/public/meldungen.xhtml",
-      "published_at": "2026-12-04T14:32:16+00:00",
-      "category": "Wirtschaft",
       "tags": [],
       "type": "News"
     },
@@ -890,10 +900,20 @@
       "type": "News"
     },
     {
+      "title": "TK-Chef Baas gibt Statement zur Termingarantie | Die Techniker - Presse & Politik - Techniker Krankenkasse",
+      "summary_de": "TK-Chef Baas gibt Statement zur Termingarantie | Die Techniker - Presse & Politik &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOTNXbjc1cDc1ZXJrSVpqbmhQTS03VFJHbFo3cl80Mmd3dlM3a0NXclNwUWJ4UEplV1ZGMHpSaFlhVlUwMnNZenpfN1JwU2JIZVRFZkhTd2t4U3VvSHZQaEJ6QnBmaGVDclgwcVdvZU5odHJzX2s5VGdoY3oyQ2tVeW5DN3BOMUJYaTFCRFNVQzFnYkMxaVNibw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T10:00:00+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
       "title": "TK-Doc App - Ihre smarte Online-Sprechstunde - Techniker Krankenkasse",
       "summary_de": "TK-Doc App - Ihre smarte Online-Sprechstunde &nbsp;&nbsp; Techniker Krankenkasse",
       "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ2x2NUJfNi1fckZ2T3ZjdlIxckYyRW1KZHRJdDJieVNGWmt1RW1pdGhLUTRnTnZ4b3ZVbEticDdwUk9fc095NHBXNzE3NC1tWExwZk9pZXEtZW5LSk5oTnN2aDh5T2RSTWlNZUNUSy1BRmx0bXF3cnVEUXU1SnFTc2MtTEp0cGRieWk3cWx3RjhKT0pqSXRwYU8xNm1iR2dOQk90NnZR?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ2x2NUJfNi1fckZ2T3ZjdlIxckYyRW1KZHRJdDJieVNGWmt1RW1pdGhLUTRnTnZ4b3ZVbEticDdwUk9fc095NHBXNzE3NC1tWExwZk9pZXEtZW5LSk5oTnN2aDh5T2RSTWlNZUNUSy1BRmx0bXF3cnVEUXU1SnFTc2MtTEp0cGRieWk3cWx3RjhKT0pqSXRwYU8xNm1iR2dOQk90NnZR?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-03T09:58:55+00:00",
       "category": "News",
       "tags": [],
@@ -920,16 +940,6 @@
       "type": "News"
     },
     {
-      "title": "Digitale Gesundheit - Techniker Krankenkasse",
-      "summary_de": "Digitale Gesundheit &nbsp;&nbsp; Techniker Krankenkasse",
-      "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRFdVcTkwRHlKUldpbU1YSTdldjZHYUtxbnNmWE5razZiTl9tajgwSTRoTko4WHVZLWpWWGNjU0ptSWU4Q1ZPeXlHdjNCRFcxd25FSkdra3B2Y1VGZm1YcmtjaTVZNGQyN1hZQWczTFExSUlIX2RNRzdUT0JGaExOMA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-03T09:58:18+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Arzneimittel - Rezept, Rechnungen & Übersicht - Die Techniker - Techniker Krankenkasse",
       "summary_de": "Arzneimittel - Rezept, Rechnungen & Übersicht - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
       "source_name": "\"site:tk.de\" - Google News",
@@ -940,41 +950,11 @@
       "type": "News"
     },
     {
-      "title": "Gesundheitsinfos für die Reise - Die Techniker - Techniker Krankenkasse",
-      "summary_de": "Gesundheitsinfos für die Reise - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
-      "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xU0d0bEdXYXdrb2dhWmhaRlhKQjU4dVBQTXNGVHRtcll2OWozWVhOTHdaOWtfcE0wT19MWnJ0QmVibG1QWFZYRE1NWVM4N3lwbGMyemJ0SVBUdGFkZDdJeHp1TTlLXzg1dnFhcDVDdw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-03T09:58:14+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "TK-Gesundheitskurse - Techniker Krankenkasse",
       "summary_de": "TK-Gesundheitskurse &nbsp;&nbsp; Techniker Krankenkasse",
       "source_name": "\"site:tk.de\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2dmN1pDbnpzd0ZaLVJab3dhUXZaNWw3LVl5cFhXdzdIdHBzb0o2bUNFbktFYm1hcnFHaFJrVVAxc2tfOE9RWGJqMU1pQjdqWFpoaU1MQllRVDVsbkszZDJ0X0NpbGxYemRUek91dXM4WmR4ZTI0M3cxUlJWRFBIeA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-03T09:58:14+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Erkrankungen - Behandlung und Leistungen - Die Techniker - Techniker Krankenkasse",
-      "summary_de": "Erkrankungen - Behandlung und Leistungen - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
-      "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ0dvekxNellSQmJlNzZBdmlWTmhNYjBOX2VlM1RXdG1ZMlNGendVYUVycE1Tb2ZHNGRHSmpVLTBfcFR5aXJReUxuWmF4NG9lcDg0S1BTMkFSdklMVjJjQ2pOTXVnSkNfRTROd1ZSanNHYVpCU1BoRzZRTVoyM1JYSg?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-03T09:58:13+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Prävention & Impfungen - Techniker Krankenkasse",
-      "summary_de": "Prävention & Impfungen &nbsp;&nbsp; Techniker Krankenkasse",
-      "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcDFTUWV3dUlQbTRqYUtzZ2FiNC1tVTB4Z3RyLUpyZk5rQTRjZ05VNzhYM0R1dkNRTVdjSXl6VkttVmZZSDJjeDJ4cjRRVkRqNUNHMlZRTXIyRUxFMDBwZTBNQ0hIN0tkSWJBZy16NV9EcnVNWUlGVXFhdzVNQS1PM084OA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-03T09:58:13+00:00",
       "category": "News",
       "tags": [],
       "type": "News"
@@ -1289,16 +1269,6 @@
       "title": "Kinder und Jugendliche: Bildgebung mit ionisierender Strahlung kann Hirntumorrisiko erhöhen - Aerzteblatt.de",
       "summary_de": "Kinder und Jugendliche: Bildgebung mit ionisierender Strahlung kann Hirntumorrisiko erhöhen &nbsp;&nbsp; Aerzteblatt.de",
       "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOHVtbzNnZU9pczh4T2tFbTY2Y3AySE54WmZfUmkyS2RwcjJKZXlTNkdiY21fSnRRTmNlSGswRDJVN1cyMmtTZS02d3lSTVpOdFVrZEpXREx1cTRLWTRhMUFSSXEySHFGNFVMc2pnMTY5UXpzLVN6Z3FtaDJNTllWSktpU1JDOUs1TVpXLV9USTdyNHROMUFObXFVQklhbi1LVnktV2JueWhHbFNMaENJazBRNEE2bHVnNWxuZXVmQzB3cUptX01vU3NtU2dWcjNxUDFacjl2YjZVT19TS3VXYTN5d3g0QmJkcGhndmMtU1pBWmlkclhsWEJUVmVhc0dX?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-02T11:49:53+00:00",
-      "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Kinder und Jugendliche: Bildgebung mit ionisierender Strahlung kann Hirntumorrisiko erhöhen - Aerzteblatt.de",
-      "summary_de": "Kinder und Jugendliche: Bildgebung mit ionisierender Strahlung kann Hirntumorrisiko erhöhen &nbsp;&nbsp; Aerzteblatt.de",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaDMwTTVuMEZZUE9oNVUwVXZMSm5WM1RrWUdLS3ZhVndmakNtNlNvZmtNcHloZ0JsUkJMc3h3T015UzE2WmJTQjJZbkhFa2tfUWl3U0lGWFRzMHdnb1k0NWpZb2tqaVdld0xkQTVVenByeWRlN1FHMWRHT3RaVk5JSUVUQi1JX2NBeUM5eEs4QUtDVjhRZjc1cEF6Z3FjRkJGb25NTlRLeFZoWWRzZEwtdXZBU3ZpZG8tXzViUDJCS3MyNmp5MkNXcl9SUGxJLU1heGd3bWM0d3FhQ0RLVjV3d3lNSm9RWFNseXduWnFIamk?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-02T11:25:53+00:00",
       "category": "Radiologie",
@@ -1316,8 +1286,8 @@
       "type": "News"
     },
     {
-      "title": "Ihre Krankenkasse: Für alle gut, für jeden anders | BARMER - Barmer",
-      "summary_de": "Ihre Krankenkasse: Für alle gut, für jeden anders | BARMER &nbsp;&nbsp; Barmer",
+      "title": "Ihre Krankenkasse: Für alle gut, für jeden anders | BARMER - BARMER",
+      "summary_de": "Ihre Krankenkasse: Für alle gut, für jeden anders | BARMER &nbsp;&nbsp; BARMER",
       "source_name": "\"site:barmer.de\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5tcm9ENWpmNXJxelMxSTdMdnEwT2g2YjZFY3NFYTRORWZMWHRwT2dZYjFWTVFPNFBkOWc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-02T10:42:56+00:00",
@@ -1426,16 +1396,6 @@
       "type": "News"
     },
     {
-      "title": "Gesundheit - Bayerns Kliniken erwarten Einschnitte beim Personal - Bayern - SZ.de - SZ.de",
-      "summary_de": "Gesundheit - Bayerns Kliniken erwarten Einschnitte beim Personal - Bayern - SZ.de &nbsp;&nbsp; SZ.de",
-      "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMzhiZGRRUmVHempsRHEzVFEzRmtPVUdYb2h4WkNyMmxuaWVxSTZjcFNBRHJSR2drejlOSHBhMHpKSEZ6NFVveGlxNGFmVG00QjhHVjhkU3RTMWxGV3BnZTVlQjZKNlJYa0V4NWNoci1ubnYyQS1BNTdMdDBIbGJhU05qeGJyUmpKcjFfY1FJaEozQlBMVWhhQnVGNzRIWHJySGl0WGwzVWhldU5maGVaTFlWbWhwUHp0TkZscHgyUUhkRW9Xd3V5OWU3R3NERHVjREg3b29Sdk1LNkxGMHRJ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-01T14:51:53+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Ärztin / Arzt in Weiterbildung (w/m/d) für Radiologie (Vollzeit/Teilzeit) - ärztestellen",
       "summary_de": "Ärztin / Arzt in Weiterbildung (w/m/d) für Radiologie (Vollzeit/Teilzeit) &nbsp;&nbsp; ärztestellen",
       "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
@@ -1486,16 +1446,6 @@
       "type": "News"
     },
     {
-      "title": "Krankenhäuser - Milliardenausgaben für Krankenhäuser - Gesundheit - SZ.de - SZ.de",
-      "summary_de": "Krankenhäuser - Milliardenausgaben für Krankenhäuser - Gesundheit - SZ.de &nbsp;&nbsp; SZ.de",
-      "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMHNPWHd4bkp6MFZhOURGejMtTkJ1NG9CSkFpWGUyaVgyTVdXNlctSHZlNTFtQkdyMjByNzhUcmRNeGwzdW9YS2ozX0F3NVVhZU9XNEo1bXJoLWFTZXhVSHBmQWpjQ25JeDN1V0ZVS3dxTGQwUDZUclo0bFBiUEd5WTVGSFcxSUs1Mk1UQ0haS3kwQlhhOEwtckN5RlhEYzgyNHJ2WGh0UV9aZTM4dzJuenFtY0M4MXRmVHhBY3V6RDgwM0Z6ZllJOFg5TjMtQk5zX19qbldLSEg?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-01T10:49:26+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Rund 1,1 Milliarden Euro für Gesundheit und Pflege in Mecklenburg-Vorpommern - DAK-Gesundheit",
       "summary_de": "Rund 1,1 Milliarden Euro für Gesundheit und Pflege in Mecklenburg-Vorpommern &nbsp;&nbsp; DAK-Gesundheit",
       "source_name": "\"site:dak.de\" - Google News",
@@ -1531,16 +1481,6 @@
       "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSlFXNExBUDFQTGxqeG5neEFrMVZheGRJQk8wNTdkWmU3c3pzb2J1cUZSRHNSektCMklhTk9ndEdlWHdKVnJoX0hrR0pFVlNEUi01NkJVUUZHRU1uYW9YWllhVGhQSDdkc3d6eXpMQ2JoNUZvNERYZl9iSXFDU0NoUzhjb2FUb0RRWWdBRHA1MGp3YWNwY1hiOWVFNkZyQlNLSm1OTVFfYXU2bWh4QTBnRzFZZ2RhOXUzQmhtTzA4X2hoSU1WaU5IaEEzV2pCZ3I2c0hF?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-01T08:29:11+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Facharzt für Innere Medizin und Gastroenterologie als Oberarzt (m/w/d) oder Facharzt für Innere Medizin mit Ziel Gastroenterologie (m/w/d), Klinik Kitzinger Land - FAZ Stellenmarkt",
-      "summary_de": "Facharzt für Innere Medizin und Gastroenterologie als Oberarzt (m/w/d) oder Facharzt für Innere Medizin mit Ziel Gastroenterologie (m/w/d), Klinik Kitzinger Land &nbsp;&nbsp; FAZ Stellenmarkt",
-      "source_name": "\"site:faz.net medizin\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPc3QtT2JZWU5NMGN0X2RNanVPQjJxN3Y1cXdtN2VrcF9qWF96REFHX0hjMTNYb0ZMbmE4eEhqN2szRFV3S29PYzM4Z09UYm44ang1T3F2NnZCc2F2STdQa0lVQ3NIaVZQVGM5Z2FwbE9IbkhmbjAxaDB5RDItQkU0dDktUFYwSkZkdGY5T2VaYnpFWHJWNkx3aGI4R1NDdjFLY2M2QkRXbjRTcEhxbkRDLXV1cVRoVXF2ODdOZlVmbmN4ekNWMW9GdFNILURjSWdPb3JlTkhYUnR2U1pOVGdHWGxFOHgzZ3h4RFN1SmsyV3p0RUsyLUx2M0diZFVsaERiSlZCOGFhTnRsRk55SnRmRXo5SQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-01T08:00:00+00:00",
       "category": "News",
       "tags": [],
       "type": "News"
@@ -1605,16 +1545,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWdlWUt4TkV5MzdYTnRFbGVDa0E2X0l1VEdobm1iOFRIWUZycC01STR1WUVQNEtpT1dnYkF3RjBfVGl0MEJ4Q2ptRTk4cFVYc1FXSXktYmg3VF8tTjBYeUFUQXFzSGJrSjNEU21MTGJuMHREcjFmM2kzeml1SUJ3aXpjbC00WHZWM1JvbFVVZlNKT1o2WUdET2NERQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-11-30T17:15:31+00:00",
       "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Debatte um GKV-Termine: Kommen weitere Regelungen? - Aerzteblatt.de",
-      "summary_de": "Debatte um GKV-Termine: Kommen weitere Regelungen? &nbsp;&nbsp; Aerzteblatt.de",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdmloOFdYVWpjR0F3WUxfVUhva1lhYWtZYmFyMXluU1k0akJsUTBYYWpzc2tqeU9idG4tUmpzdzVlMUgzendIb1JyM2g0Z2dPYmhkY002dHlJZktGSW8wa2diLTdJQmdVOTdob0hhSUo5ZmVRRmNJQ1ZPSExSWTVrWThBMDFSeURLNmxmYjQxNGhiYmdEdWZMTWtPUTNGVDRzZlhkcE93OVd2Sk5WVndOQXpxQ2RhQ3d0?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-11-30T15:55:31+00:00",
-      "category": "Gesundheitspolitik",
       "tags": [],
       "type": "News"
     },
@@ -1774,16 +1704,6 @@
       "source_name": "\"site:spiegel.de gesundheit\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTzliWlhTN2FIYVJpeGxtbEV1N2pqOUQwY294Z3IwbFVNLWkxN2hUX3ZxZThlcXFndlA3RjhydDZrZHM2VjR6QUowZDNUSVl0bF9aRGw4S1lhV0hFTnJXQ2M3RW1zbWRkS25vQ2NtVXpvR2RMSEw5NUlHWGRQZ1ZZSVJidW5tdmhHaHc4SV84R1BiMS1ET1BlVzRfb2VPSVYwVnBNUTJEUnFOUDAxS0JOTmwtazhHVzlFeXQ0SlI3dWQxWW9MVVJDd2xVa0dLVy1YSzZBdllWbkwwVGlpMlBlSEJPUnE?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-11-28T11:16:00+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Gesundheit: Gensch warnt vor drohender Schieflage von Krankenhäusern - DIE ZEIT",
-      "summary_de": "Gesundheit: Gensch warnt vor drohender Schieflage von Krankenhäusern &nbsp;&nbsp; DIE ZEIT",
-      "source_name": "\"site:zeit.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQandrdy1Qd0pIVnZROXhlY2p1MU12cEhobjJvOEF0QmFybTducUZyVVF6YVJtZVhkUVcwdU90V0hCSkRPTkxJOS1hV2FGcDhhbEhERGVFNnBmLU8yQlc2Slpac3Q3TmhicWZHdFNFdTczODl0YktQX2VEbVBFTFJBYTMzclllV1g5UjFuR3l6LWk5eDRBQTRWXw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-11-28T03:00:27+00:00",
       "category": "News",
       "tags": [],
       "type": "News"
@@ -2053,16 +1973,6 @@
       "type": "Studie"
     },
     {
-      "title": "Fremdkörpergefühl im Hals: Ursachen, Symptome & Hilfe - DAK-Gesundheit",
-      "summary_de": "Fremdkörpergefühl im Hals: Ursachen, Symptome & Hilfe &nbsp;&nbsp; DAK-Gesundheit",
-      "source_name": "\"site:dak.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQnhlMGZOQ19uRk1rOWRqWml4dHBjZHkyUzU0V0NnVHdqRkFzVTd2WlJRMzh3ZlJVUzdENU55dlcwc2oyWG1VMURqM2EwVDNwSUdnUFRKa0paTTJTdWwzQUVwMW82eTM3Mk9ZdUNHeVFBZlNad05QUmNudEtRcHdwQ3U3c25RQk5KNWc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-11-25T13:59:46+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Diagnostic Imaging articles: Update",
       "summary_de": "",
       "source_name": "Diagnostic Imaging articles",
@@ -2111,7 +2021,17 @@
       "title": "Drei Jahresarbeitsentgeltgrenzen 2027: Versicherungspflicht und Bestandsschutz prüfen - Techniker Krankenkasse",
       "summary_de": "Drei Jahresarbeitsentgeltgrenzen 2027: Versicherungspflicht und Bestandsschutz prüfen &nbsp;&nbsp; Techniker Krankenkasse",
       "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnBhSGNmYUdLcmxqVi1ZYW9jbV9hWUhxV1hkZ2FuaEVLVEVDS1lqQUpnMG01VVNNRUYxaG1iU0ZZMUUteXFraHltWGdrWWdFbk0yTzV1MnlnbVNKNUJSdnhDSnhrRk9mb2VJaWRFcE9NOVYtTkpCQlIzZU53ckQyZVBzT3hfbzN5RHFBUktPaEJEdGxPQlBkbURtYkJHdVZ3U0JQamZlRXBfMEFHenh2Sm5NNXV0cEZhbzgwcnM4VFN6VnowUVFDZkFTYVpwdw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnBhSGNmYUdLcmxqVi1ZYW9jbV9hWUhxV1hkZ2FuaEVLVEVDS1lqQUpnMG01VVNNRUYxaG1iU0ZZMUUteXFraHltWGdrWWdFbk0yTzV1MnlnbVNKNUJSdnhDSnhrRk9mb2VJaWRFcE9NOVYtTkpCQlIzZU53ckQyZVBzT3hfbzN5RHFBUktPaEJEdGxPQlBkbURtYkJHdVZ3U0JQamZlRXBfMEFHenh2Sm5NNXV0cEZhbzgwcnM4VFN6VnowUVFDZkFTYVpwdw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Fremdkörpergefühl im Hals: Ursachen, Symptome & Hilfe - DAK-Gesundheit",
+      "summary_de": "Fremdkörpergefühl im Hals: Ursachen, Symptome & Hilfe &nbsp;&nbsp; DAK-Gesundheit",
+      "source_name": "\"site:dak.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQnhlMGZOQ19uRk1rOWRqWml4dHBjZHkyUzU0V0NnVHdqRkFzVTd2WlJRMzh3ZlJVUzdENU55dlcwc2oyWG1VMURqM2EwVDNwSUdnUFRKa0paTTJTdWwzQUVwMW82eTM3Mk9ZdUNHeVFBZlNad05QUmNudEtRcHdwQ3U3c25RQk5KNWc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-11-25T08:00:00+00:00",
       "category": "News",
       "tags": [],
@@ -2378,16 +2298,6 @@
       "type": "News"
     },
     {
-      "title": "Fachärztin/-arzt für Radiologie 50-100% - ärztestellen",
-      "summary_de": "Fachärztin/-arzt für Radiologie 50-100% &nbsp;&nbsp; ärztestellen",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkZLTzZmbEhzbk9RWHBldVBRX2JzTlRVSFJnWDhBUkliUFpyX3F0QzJTZFp2V2dheVhlMVJUX1pKRkVhMWV6TXVpVl9nYThYVk5yZktwbGtfaXBZNVl4S2dST21sUHQ4bmR5Z29ZVFF0bHFITWE3VkExZ2N3WXFncHBEWW0wLWo2X3dKa3dqWnNEVDQ0bGtoYTBLZVVHWlE?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "IQTIG legt erste Ergebnisse zur Evaluation von Qualitätsverträgen im Krankenhaus vor",
       "summary_de": "Berlin, 19. November 2026 – Qualitätsverträge können Verbesserungen in der stationären Versorgung unterstützen – insbesondere bei spezifischen Abläufen wie Patientenschulungen und Screenings. Das zeigt der erste Bericht des Instituts für Qualitätssicherung und Transparenz im Gesundheitswesen (IQTIG) zur ersten Generation der Qualitätsverträge. Zugleich macht die Evaluation deutlich: Die beobachteten Effekte unterscheiden sich je nach Leistungsbereich.",
       "source_name": "Pressemitteilungen | IQTIG",
@@ -2521,7 +2431,7 @@
       "title": "Meine BARMER: Krankenkasse kann so einfach sein - Barmer",
       "summary_de": "Meine BARMER: Krankenkasse kann so einfach sein &nbsp;&nbsp; Barmer",
       "source_name": "\"site:barmer.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95SFVmdWpZcmRyZjQ3NWJEc0w3cTBPbzgwXzkzNDlOaF95eGlUNU1QMURvc1QzTlFSdjJoVktOOTM3elR1R1ExdkVfVVdyOG1ua1QzcEstOGlyZXB6YU1meEZFZHRfY2RtYmRXT3YxWllPby1Rb2c?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95SFVmdWpZcmRyZjQ3NWJEc0w3cTBPbzgwXzkzNDlOaF95eGlUNU1QMURvc1QzTlFSdjJoVktOOTM3elR1R1ExdkVfVVdyOG1ua1QzcEstOGlyZXB6YU1meEZFZHRfY2RtYmRXT3YxWllPby1Rb2c?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-11-17T08:00:00+00:00",
       "category": "News",
       "tags": [],
@@ -2583,7 +2493,7 @@
       "title": "Digitale Angebote für Pflegende - DAK-Gesundheit",
       "summary_de": "Digitale Angebote für Pflegende &nbsp;&nbsp; DAK-Gesundheit",
       "source_name": "\"site:dak.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcndBTEpfRXFyLVlQbzltMUdOckJ4ZWZkbHZPQ09VSEh6VDk0Q2s1WTJZcExMcXhPV28zejZoWElnUHgxNmdzTFQ0N0ZiT0ZtTXB5bGVpMld4dkI5SUNSSTB1LTBnVDY5aDRwSFZBdkF1dUtRdkRkZXQ4Y0l0NVBvVUFWalNpQQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcndBTEpfRXFyLVlQbzltMUdOckJ4ZWZkbHZPQ09VSEh6VDk0Q2s1WTJZcExMcXhPV28zejZoWElnUHgxNmdzTFQ0N0ZiT0ZtTXB5bGVpMld4dkI5SUNSSTB1LTBnVDY5aDRwSFZBdkF1dUtRdkRkZXQ4Y0l0NVBvVUFWalNpQQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-11-16T13:09:24+00:00",
       "category": "News",
       "tags": [],
@@ -2614,6 +2524,16 @@
       "summary_de": "Zentrale Nagelsweg 27-31 20097 Hamburg Datum 16.11.2026 Ö entliche Bekanntmachung über eine ö entliche Zustellung Für Manuel &nbsp;&nbsp; DAK-Gesundheit",
       "source_name": "\"site:dak.de\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdzl6NDhSMWEtSWtyY0dwTGFBVlRndmpCN3BHaHItZEF3bVpwR1puTjlGS0JjOUVfMVJqczg3TktxS1hHN19YYlVCWXBWX29FdjNRN0pWeV93NUN1OWhrc0dBZ2cwUGFHWkV0aVNoMkNCSHAzWU9ldkpsRjhyRzNrVFY4SDBYX3A5M3MyVjMtbFVOU0tROEN0eEJwZTdKTnAwUWdkVXM4SzJKUVk5UXgta2dBbjNpYWNUdE56d0M5bWtfZjQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-11-16T08:00:00+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Assistenzarzt (m/w/d) Allgemeinmedizin Unfallchirurgie Innere Medizin für unser Zentrum für Alterstraumatologie - FAZ Stellenmarkt",
+      "summary_de": "Assistenzarzt (m/w/d) Allgemeinmedizin Unfallchirurgie Innere Medizin für unser Zentrum für Alterstraumatologie &nbsp;&nbsp; FAZ Stellenmarkt",
+      "source_name": "\"site:faz.net medizin\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMm84Z1VpU2txbkdZb3h2RWFLYnRLME1tb2JvdmZiMmFud0M1ZlFzemZBQXhGRzZ3UFF3WkJKR1JsTHlUcjRGa0VIOGpZT3JTd2pKaEE0aHQtTFlrOVI1UW5hajJ6WmFTYnVORmpnbG9ZMXUyVXRyLTN0bTU2RzltMm15dEE0UEpBanJaRWN5Nzd4WC1oRFEtSjdEOUlNNmxhUEFqaldock9kTjFsOV9RYWZxWHJUal83XzQzNERyYnRlQURscEpMRE96RTB6T0lZTzg5TUxWQnBkRUEzaFpYY0J4QWFqRUczbTVrV0hpSmE4RGtad2p5UFpycw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-11-16T08:00:00+00:00",
       "category": "News",
       "tags": [],
