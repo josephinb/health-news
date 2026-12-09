@@ -1,8 +1,280 @@
 {
-  "generated_at": "2026-12-09T08:55:23.722408+00:00",
+  "generated_at": "2026-12-09T23:49:15.112291+00:00",
   "window_days": 42,
-  "count": 270,
+  "count": 291,
   "items": [
+    {
+      "title": "US-Apotheken: Mehr Schließungen in sozial schwachen Regionen",
+      "summary_de": "Amerikanische Apotheken mit geringem Rezeptaufkommen haben ein deutlich h&ouml;heres Risiko, ihren Betrieb einzustellen, wie eine Studie zeigt. Besonders betroffen sind unabh&auml;ngige Einrichtungen und Apotheken, die sozial benachteiligte Bev&ouml;lkerungsgruppen versorgen.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/mehr-schliessungen-in-sozial-schwachen-regionen-172584/",
+      "published_at": "2026-12-09T23:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
+      "title": "Gesundheit - Bundestag beschließt Widerspruchsregelung für Organspenden - Gesundheit - SZ.de - SZ.de",
+      "summary_de": "Gesundheit - Bundestag beschließt Widerspruchsregelung für Organspenden - Gesundheit - SZ.de &nbsp;&nbsp; SZ.de",
+      "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVGNrbWUwZTRqNUlYYVhzR2pKNm9kTXdPYU9zOUQwWlpHd1YwLWVOeXVpOHg1MnN1QlNQVHY4TlpQQ0V0OEd0SUpybU4yalBmS1VJUFNRbEFIZk5tYXdkd0ZYSUVhUFFxTWxubGcwaTQxNEFPQWxqczcyZDR0d3U4T29aSEJPOG5XaHZBaTRDQkRFV21YOTQ4R3dFTjhIWVg2UmdHMi1heHZjeDFEbU1jaHZkZlVvZUc0ZEZNNDNyck5tTHY0eHIxV1RscHF5ZEJIZlBKS1YyakVUSE53eXhyNUc2aEJOTm1GTGdWRXJpT1A?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-09T19:04:40+00:00",
+      "category": "Gesundheitspolitik",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Häufige Arzneistoffe: Steckbrief Dapagliflozin",
+      "summary_de": "Dapagliflozin (Forxiga&reg;) war 2012 der erste Hemmer des Sodium-Glucose-Cotransporters 2 (SGLT-2), der in der EU auf den Markt kam. Seitdem hat das Antidiabetikum eine zweite Karriere bei Herz- und Niereninsuffizienz gemacht.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/steckbrief-dapagliflozin-172406/",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "category": "Wirtschaft",
+      "tags": [
+        "Europa"
+      ],
+      "type": "News"
+    },
+    {
+      "title": "MHRA Advice to parents: Do not use heated or frozen tummy belts on babies",
+      "summary_de": "Parents and caregivers should not use heated or frozen tummy belts and wraps on babies following reports of serious burns, tissue injury or hypothermia.",
+      "source_name": "Medicines and Healthcare products Regulatory Agency - Activity on GOV.UK",
+      "source_url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
+      "published_at": "2026-12-09T16:29:57+00:00",
+      "category": "Europa",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Do not use heated or frozen tummy belts for baby colic: risk of serious burns (DSI/2026/017)",
+      "summary_de": "Parents and caregivers should not use heated or frozen tummy belts on babies, including for the relief of colic, wind, reflux or associated discomfort. Suppliers must immediately cease sale and supply of these products.",
+      "source_name": "Medicines and Healthcare products Regulatory Agency - Activity on GOV.UK",
+      "source_url": "https://www.gov.uk/drug-device-alerts/do-not-use-heated-or-frozen-tummy-belts-for-baby-colic-risk-of-serious-burns-dsi-slash-2026-slash-017",
+      "published_at": "2026-12-09T16:17:51+00:00",
+      "category": "Europa",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Diagnostic Imaging articles: Update",
+      "summary_de": "",
+      "source_name": "Diagnostic Imaging articles",
+      "source_url": "https://www.diagnosticimaging.com/view/seven-key-questions-ai-liability-shifting-standard-of-care-radiology",
+      "published_at": "2026-12-09T16:10:00+00:00",
+      "category": "Radiologie",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Schuppenflechte: Ursachen, Symptome und Behandlung - DAK-Gesundheit",
+      "summary_de": "Schuppenflechte: Ursachen, Symptome und Behandlung &nbsp;&nbsp; DAK-Gesundheit",
+      "source_name": "\"site:dak.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pcGwwdHNDMldiYVlOc25uSW1kdkFpeGNCNlpZR2NjTnNYbGZmcEVBUWx4UzNTOVdOdUZPVlE3emdfWVZOX3g2ZEJ6RDdaaTlRVW10WHZ5eEtXekQ0elpfUlVOeWtXREEtVTEyaGg5QTVIVVNPQ0ZRN1Q5Y1F4NW8?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-09T15:30:58+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Neue Möglichkeiten für Apotheken: Mehr Arbeit für bessere Zeiten",
+      "summary_de": "Um einen wirklichen Wendepunkt beim Apothekensterben zu schaffen, m&uuml;ssen Apotheken die neuen Chancen der Apothekenreform nutzen, hie&szlig; es bei der AKWL. Bessere Zeiten werde es nur durch mehr Arbeit geben. Womit man anf&auml;ngt und was man anbietet, hat jeder selbst in der Hand.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/mehr-arbeit-fuer-bessere-zeiten-172595/",
+      "published_at": "2026-12-09T15:25:40+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Kommentar: Eine wahre Sprunginnovation",
+      "summary_de": "Seit wenigen Tagen ist das Daraxonrasib-haltige Rasonque&trade; verf&uuml;gbar &ndash; zur &Uuml;berbr&uuml;ckungsversorgung im US-amerikanischen Design bis es die Umverpackungen f&uuml;r den deutschen Markt gibt. Ein Kommentar zu dieser Innovation beim Pankreaskrebs.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/eine-wahre-sprunginnovation-172577/",
+      "published_at": "2026-12-09T15:15:00+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "»DF Aurelon«: Jens Spahn gründet Beratungsfirma mit Ehemann",
+      "summary_de": "Immobilien, Beteiligungen und Verm&ouml;genswerte: Daf&uuml;r wurde die DF Aurelon GmbH gegr&uuml;ndet. Der ehemalige Gesundheitsminister ist Co-Gesch&auml;ftsf&uuml;hrer der Firma mit Sitz in Ahaus (Nordrhein-Westfalen).",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/jens-spahn-gruendet-beratungsfirma-mit-ehemann-172593/",
+      "published_at": "2026-12-09T14:56:45+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Gesundheitsversorgung - Brandenburgs Krankenhäuser stehen vor großen Veränderungen - Gesundheit - SZ.de - SZ.de",
+      "summary_de": "Gesundheitsversorgung - Brandenburgs Krankenhäuser stehen vor großen Veränderungen - Gesundheit - SZ.de &nbsp;&nbsp; SZ.de",
+      "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYVh3RG5iMG9Wbkh1Vjk0VUpyNWhPTjRJQXQ5a1A3VDNYa1lod04wa0gwdVJfb3pSY2daODZHb2padTE1c3I1UTh1dnljVVhwYXpPZjhGNHJ4a2NNMnBJREFTRHZ2eWY0eXdSRko5X1M2VDFiZjVWVEdETGw0ZEFUb2M3R2ljeGZvb1FVZS1jY2FUXzEtUXNFVG8ybnNuVl80blJkRmhDSWZCbUVPT2I3RmYzUlRSb0ZSY3lDbTFkVVpCaG1sRC1OcmNVNVJfZ0czVzRGUlFBblJZQ0s1Z1pzZzhCdDA2WDlGYlJQRUhlMWVGTFJqZEM5N1ZmaE00TGp0T1E?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-09T14:51:31+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "ABDA zum dm-med-Urteil: »Besonderer Wert von Arzneimitteln verneint«",
+      "summary_de": "Das Landgericht Karlsruhe h&auml;lt das Gesch&auml;ftsmodell von dm-med f&uuml;r rechtm&auml;&szlig;ig und hat die Klage der Wettbewerbszentrale abgewiesen.&nbsp;Die ABDA sieht in dem Urteil eine Gefahr f&uuml;r den Verbraucherschutz. dm f&uuml;hlt sich in seiner Rechtsauffassung best&auml;tigt.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/besonderer-wert-von-arzneimitteln-verneint-172591/",
+      "published_at": "2026-12-09T14:50:49+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Kommunalabwasserrichtlinie: Umweltministerium stoppt vorerst KARL-Umsetzung",
+      "summary_de": "Beim Thema Kommunalabwasserrichtlinie (KARL) bleibt die Lage weiterhin offen: Das Bundesumweltministerium (BMUKN) hat angek&uuml;ndigt, die EU-Vorgaben vorerst nicht in deutsches Recht umzusetzen. Der Verband Pharma Deutschland kritisiert die abwartende Haltung.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/umweltministerium-stoppt-vorerst-karl-umsetzung-172589/",
+      "published_at": "2026-12-09T14:40:10+00:00",
+      "category": "Europa",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Bei Mangel: Vitamin-D-Gabe kann Krebssterblichkeit senken",
+      "summary_de": "Einer neuen Analyse des Deutschen Krebsforschungszentrums zufolge kann eine Vitamin-D-Supplementation die Krebssterblichkeit verringern. Das gilt aber nur f&uuml;r Patienten mit einem Mangel.&nbsp;",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/vitamin-d-gabe-kann-krebssterblichkeit-senken-172588/",
+      "published_at": "2026-12-09T14:35:09+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Sachsen-Anhalt: AfD-Regierung weckt Sorgen um medizinische Versorgung",
+      "summary_de": "Um Flagge gegen die AfD zu zeigen, sind gestern viele prominente Politikerinnen und Politiker nach Magdeburg gefahren. Mit dabei waren unter anderem der gesundheitspolitische Sprecher der SPD, Christos Pantazis, und die &Auml;rztin und Gr&uuml;nen-Abgeordnete Paula Piechotta.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/afd-regierung-weckt-sorgen-um-medizinische-versorgung-172586/",
+      "published_at": "2026-12-09T14:10:08+00:00",
+      "category": "Versorgung",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Zu einem Lieferengpass gibt es eine neue Mitteilung:",
+      "summary_de": "Typ: &#196;nderungsmeldung Arzneimittel: Fluorescein Alcon 10% pU: Alcon Deutschland GmbH",
+      "source_name": "RSS-Feed BfArM/PEI(ohne Humanimpfstoffe): Lieferengpassmeldungen",
+      "source_url": "https://anwendungen.pharmnet-bund.de/lieferengpassmeldungen/faces/public/meldungen.xhtml",
+      "published_at": "2026-12-09T13:39:28+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Warentest-Umfrage: Kassen planen keine Beitragserhöhung",
+      "summary_de": "Erste Zahlen und Ank&uuml;ndigungen der Krankenkassen deuten darauf hin, dass die Zusatzbeitr&auml;ge im kommenden Jahr stabil bleiben k&ouml;nnten. Dies legt jetzt auch eine Umfrage der Stiftung Warentest nahe. Demnach plant keine Kasse eine Erh&ouml;hung, einige wollen die Beitr&auml;ge sogar senken.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/kassen-planen-keine-beitragserhoehung-172580/",
+      "published_at": "2026-12-09T13:30:00+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Organspende: Auch in hohem Alter möglich",
+      "summary_de": "Wer denkt, eine Organspende mit &uuml;ber 70, 80 oder 90 Jahren sei nicht m&ouml;glich, irrt. Worauf es stattdessen ankommt.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/auch-in-hohem-alter-moeglich-172581/",
+      "published_at": "2026-12-09T13:30:00+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Wissenschaftliche*r Projektmitarbeiter*in und Projektkoordinator*in (m/w/d) im TK-Projekt \"Gesunde Hochschule - Mentale Gesundheit und Resilienz\" - ZEIT Stellenmarkt",
+      "summary_de": "Wissenschaftliche*r Projektmitarbeiter*in und Projektkoordinator*in (m/w/d) im TK-Projekt \"Gesunde Hochschule - Mentale Gesundheit und Resilienz\" &nbsp;&nbsp; ZEIT Stellenmarkt",
+      "source_name": "\"site:zeit.de gesundheit\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQV0hnWlRPejNvWWtfa05JMzJvSi1TVkM4bnRFRUV6Y0JwSzdOMy0wVHBQM2YzbXFPSE5BWm9Ha3h0emVwSU9HOXBSM0JQUmpxbDgzZVJlZk1CYXdiOXE3OUpyZkU3eVdlLXctRnBCT1NsNWtoM185Nk1FbHZ4WGt0RnlsS1ZQdDM3aTUwek5jeW0zZUJFNGJRdWktdk9GdW5MeVFTYkdpMEsxM215Q0ZmazlZR2J5cU9fOWZCQzVhNDA2Q1d2RnJ4bHIxN1AyRlNKT1RkWDVENzBTdVJsY0FMNWV3SVZORTdoVGxTek0yQ05mUWxpOHFXak1YRnYwTUN0Um5ManVmWFYxQWxMTTNzQ0N3STY0alk4MUdQaEtscFFpRmJUemYzTzR5aV9ZbmRFd01XRUlfVVNtSC1OSmdHTm80Wkc4UQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-09T13:27:12+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Landgericht Karlsruhe: dm darf weiter OTC versenden",
+      "summary_de": "Die Drogeriekette dm darf weiter OTC-Arzneimittel aus Tschechien versenden. Das hat das Landgericht Karlsruhe soeben entschieden und damit die Klage der Wettbewerbszentrale in erster Instanz abgewiesen. Es l&auml;gen keine Verst&ouml;&szlig;e gegen den lauteren Wettbewerb vor, so das Gericht.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/dm-darf-weiter-otc-versenden-172585/",
+      "published_at": "2026-12-09T13:25:37+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Allianz Therapietreue: Jeder fünfte Apotheker beobachtet nicht eingelöste Rezepte",
+      "summary_de": "Laut einer Befragung der Stiftung Gesundheit sehen mehr als 90 Prozent der &Auml;rzte- und Apothekerschaft in mangelnder Therapietreue ein Risiko f&uuml;r den Behandlungserfolg. Die Studie wurde&nbsp;zum Auftakt der &raquo;Allianz Therapietreue Deutschland&laquo; vorgestellt.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/jeder-fuenfte-apotheker-beobachtet-nicht-eingeloeste-rezepte-172579/",
+      "published_at": "2026-12-09T13:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
+      "title": "Paritätische Stelle: DAV-Gutachten belegt hohe Haftungsrisiken",
+      "summary_de": "Die Parit&auml;tische Stelle von Kassen und Apothekern wurde geschaffen, um Verst&ouml;&szlig;e gegen die Preisvorschriften oder andere Regelungen des Rahmenvertrags zu ahnden. Doch auch die jetzt erfolgte gesetzgeberische Klarstellung l&ouml;st die Haftungsfrage nicht, wie ein Gutachten des Deutschen Apothekerverbands (DAV) aufzeigt.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/dav-gutachten-belegt-hohe-haftungsrisiken-172578/",
+      "published_at": "2026-12-09T12:30:09+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Resolution aus Westfalen-Lippe: Vielfalt braucht und lebt die Apotheke",
+      "summary_de": "Vor dem Hintergrund der Ernennung eines ersten AfD-Ministerpr&auml;sidenten in Sachsen-Anhalt am Vortag bekennt sich die Apothekerkammer Westfalen-Lippe (AKWL) in aller Deutlichkeit zu Vielfalt und Respekt f&uuml;r alle in den Apotheken.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/vielfalt-braucht-und-lebt-die-apotheke-172576/",
+      "published_at": "2026-12-09T12:25:09+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Arzt / Facharzt Radiologie Stellenangebote in Cottbus (3) - ärztestellen",
+      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Cottbus (3) &nbsp;&nbsp; ärztestellen",
+      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMUxyRkFSbVVmei1lTjhiOTMyNkVNdmxSQUdJNUJpNWlPZFZxWm1NalpNRUkycGxhTWNTN0E2ZzZWZFhZc3ZvWGpnM2hXQWY5N2Y5MTNVMG91UURfN1pPZDNnT1JIbEQxOUJab253SEdPYVV2OVhrTzJTcUtPa0huTHphUHNVR0dha0E?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-09T11:59:44+00:00",
+      "category": "Radiologie",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Chiropraktik: Kann man sich den Rücken gesund knacken lassen? - Gesundheit - SZ.de - SZ.de",
+      "summary_de": "Chiropraktik: Kann man sich den Rücken gesund knacken lassen? - Gesundheit - SZ.de &nbsp;&nbsp; SZ.de",
+      "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeHRIOXFLaWtLdW4xTHBrT1kwckxXQUVKLWZpUG9waHYzWUJhcHJiLWpzaFNub25iTlNubmtQZHdWNEMyaXBSM2pBSTdmLWhWV2dFcnJCTVNwckZfRzE1YWRJLUhXS0RVS2xSV3ZwMkwtcUtic0hWNWgtUVZLTkJpRllDVVhLNWpsM3hwWEdkRzNrN19aV2l0OHBQcVpLUU9fbkRJcDUyR1VNVExQbjZ2ejhCTQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-09T11:53:40+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Demenzprävention: Auch Mini-Bewegungseinheiten zeigen Effekt",
+      "summary_de": "Treppensteigen, Eink&auml;ufe tragen oder z&uuml;gig gehen: Bereits kurze intensive Belastungen im Alltag k&ouml;nnten einen Beitrag zur Demenzpr&auml;vention leisten. Darauf deutet eine gro&szlig;e britische Beobachtungsstudie hin.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/auch-mini-bewegungseinheiten-zeigen-effekt-172572/",
+      "published_at": "2026-12-09T10:30:00+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Bis Herbst 2032: Noventi verlängert Vertrag von Finanzvorstand Steimel",
+      "summary_de": "Noventi-Finanzvorstand Frank Steimel soll den M&uuml;nchner Gesundheitsdienstleister nach der abgeschlossenen Sanierung weiterhin gemeinsam mit Vorstandschef Mark B&ouml;hm f&uuml;hren. Der Aufsichtsrat verl&auml;ngerte Steimels Vertrag f&uuml;r f&uuml;nf Jahre.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/noventi-verlaengert-vertrag-von-finanzvorstand-steimel-172571/",
+      "published_at": "2026-12-09T10:10:08+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
     {
       "title": "Neues Verfahren QS Prostata-Ca startet am 1. Januar 2027 in den Regelbetrieb",
       "summary_de": "Berlin, 8. Dezember 2026 –&nbsp;Zum 1. Januar 2027 startet das neue Qualitätssicherungsverfahren&nbsp;Lokal begrenztes Prostatakarzinom (QS Prostata-Ca) in den bundesweiten Regelbetrieb. Für das QS-Verfahren werden erstmals Daten der klinischen Krebsregister in der datengestützten einrichtungsübergreifenden Qualitätssicherung genutzt. Den Leistungserbringern entsteht kein zusätzlicher Aufwand für eine fallbezogene QS-Dokumentation.&nbsp;",
@@ -10,6 +282,46 @@
       "source_url": "https://iqtig.org/presse/pressemitteilungen/news/neues-verfahren-qs-prostata-ca-startet-am-1-januar-2027-in-den-regelbetrieb/",
       "published_at": "2026-12-09T09:53:00+00:00",
       "category": "Versorgung",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Streit um dm-med: Gericht entscheidet über dm-Arzneimittelversand",
+      "summary_de": "Die Wettbewerbszentrale klagt am Landgericht Karlsruhe gegen die Drogeriemarktkette wegen des Versandhandels dm-med. Welche Argumente die Seiten anführen und welche Bedeutung das Urteil haben dürfte.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/gericht-entscheidet-ueber-dm-arzneimittelversand-172570/",
+      "published_at": "2026-12-09T09:45:09+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer",
+      "summary_de": "Ein in den USA bereits zur Schizophrenie-Therapie zugelassenes Medikament k&ouml;nnte auch Patienten mit Alzheimer-Demenz und psychotischen Symptomen helfen.&nbsp;",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/neuer-ansatz-gegen-halluzinationen-und-wahn-bei-alzheimer-172557/",
+      "published_at": "2026-12-09T09:30:00+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Medicines: apply for a parallel import licence",
+      "summary_de": "How to get a parallel import licence for your medicine in the UK, including pharmacovigilance requirements and submitting your application.",
+      "source_name": "Medicines and Healthcare products Regulatory Agency - Activity on GOV.UK",
+      "source_url": "https://www.gov.uk/guidance/medicines-apply-for-a-parallel-import-licence",
+      "published_at": "2026-12-09T09:10:56+00:00",
+      "category": "Europa",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Teleradiologie: Medius Kliniken lassen CT extern befunden - kma Online",
+      "summary_de": "Teleradiologie: Medius Kliniken lassen CT extern befunden &nbsp;&nbsp; kma Online",
+      "source_name": "\"radiologie\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdXd2U0FwT0ZUNTF2LVdQRVJaR1V2Wk90RnRjQUtrZldxdmg0dk10RlZ5b1RjUUNtZnBBMUZlSmh2MWppTXJYU2ZWaUNTNWZDU043M1kzdnIyQzRIdTlaQTRBMGExU0Y5ZUJ4RmlOSzJDOV9hcGwwalBQY0VkWEx6UDE3dDRNU1JVRXZELWlKdmdua0pqOXVJZjdJX0thQzRzbmhTeHh4Y2NYNEVndnFUOUtXNE5qQUhEMkNJcVB1UDg?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "category": "Radiologie",
       "tags": [],
       "type": "News"
     },
@@ -23,6 +335,16 @@
       "tags": [
         "Wirtschaft"
       ],
+      "type": "News"
+    },
+    {
+      "title": "Atopische Dermatitis: Basispflege nach individueller Verträglichkeit aussuchen",
+      "summary_de": "Was bringt die Basispflege in Bezug auf den Hautzustand, den Juckreiz und die H&auml;ufigkeit von Krankheitssch&uuml;ben bei Patienten mit atopischer Dermatitis (Neurodermitis)? Das hat das &raquo;Evi-News&laquo;-Team der Uni Leipzig f&uuml;r die Apotheken zusammengefasst.",
+      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
+      "source_url": "https://www.pharmazeutische-zeitung.de/basispflege-nach-individueller-vertraeglichkeit-aussuchen-172558/",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "category": "Wirtschaft",
+      "tags": [],
       "type": "News"
     },
     {
@@ -41,16 +363,6 @@
       "source_name": "\"site:faz.net medizin\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHBnNkNYUmJncUVkZlVUNUJHNEFlenJ0SjJPSHh2OE1LOThUQ2lxWVhMeWU5blZxLVQ3WGw0cllrb1dvQ3YtNWVseUpVekU4U3AxYWZjT1VhTVI4cHZmSmhWSWdiRUVmdUtYR3pFNkNYbjMyakhFR1EtckxKMVkwYXVudS0tSWxLN1JCX2g0N1pYWndJX1RIb2VMcV80QmJOaEVSVldobWlmeFhuUXRYYWdtQQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-09T06:26:30+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Rezeptfreie Medikamente: Worum es beim Rechtsstreit um die dm-Online-Apotheke geht - DIE ZEIT",
-      "summary_de": "Rezeptfreie Medikamente: Worum es beim Rechtsstreit um die dm-Online-Apotheke geht &nbsp;&nbsp; DIE ZEIT",
-      "source_name": "\"site:zeit.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdEhIbVcwOHdHY3pSRmdWZ3YzRFBlZ3VkZHoyelQ5amNDbWFBS1ZzLVNoNWRXYWdaM09INjdYR0htYTZlTTE5OUI4MVNFWXNqODRONDZTanlrZEJaOVNGUDBwTFhQdkdGOTZ2ZW04SGZNM29tZTBYcDJJRE0xaDBTRG5PUWRMYzh6azNxdXJ3c2duZkEtTi1uaQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-09T06:25:10+00:00",
       "category": "News",
       "tags": [],
       "type": "News"
@@ -96,6 +408,16 @@
       "type": "News"
     },
     {
+      "title": "Radiologie Klinik Stellenangebote in Sachsen (2) - ärztestellen",
+      "summary_de": "Radiologie Klinik Stellenangebote in Sachsen (2) &nbsp;&nbsp; ärztestellen",
+      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSURVemNfTzRuVFp2aFdGbEloUVZ4UmliUzZQNFpneDRxNWVpNzF1UXJ1U2VYU1Rwc3BVVnBobTF5eGkzYnZmcUpRbm42cmt1RnducU1pMWtVenJwS01TOW91clE4bGg3M3R1c2QySzFzQmhxaUVwSDhPVGhSWHhaald3VnNnWVJPbVZjYXd4NzlIbFVoUHFKTkxvMDdEMVRFdEJTaA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-09T00:27:33+00:00",
+      "category": "Radiologie",
+      "tags": [],
+      "type": "News"
+    },
+    {
       "title": "Leitender Oberarzt (m/w/d) für Psychosomatische Medizin und Psychotherapie (Chefarzt-Stellvertretung) - Stellenmarkt FAZ",
       "summary_de": "Leitender Oberarzt (m/w/d) für Psychosomatische Medizin und Psychotherapie (Chefarzt-Stellvertretung) &nbsp;&nbsp; Stellenmarkt FAZ",
       "source_name": "\"site:faz.net medizin\" - Google News",
@@ -116,21 +438,21 @@
       "type": "News"
     },
     {
-      "title": "Bad Mergentheim: Caritas-Krankenhaus nimmt neue Angiografie-Anlage in Betrieb - Main-Post",
-      "summary_de": "Bad Mergentheim: Caritas-Krankenhaus nimmt neue Angiografie-Anlage in Betrieb &nbsp;&nbsp; Main-Post",
-      "source_name": "\"radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSXg5ZUU0WVE4QU4xMk43ZmRVRG5Ea3JIR1JteHJGZzNKWGNfWGgwQkVWX1BIaUdSUERiVDhpNFU1cld1Uzk1Q05kaTAyWUhvYnJJTkNCT0ZfMnF6WW1xYm82c2RNT0c5LXlsdDh5Z1hRalpVR09DUGlpeTVBMGtIVmpBWGhOaTFOVmRwNzVvZjlJbnc5VzNDODdjbS1NMS1MRTdaVkNDUW1BdkdHSG1DOFE3XzM2UWNUT2FwVGFROA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-08T21:09:11+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "AI may reshape radiology liability and governance",
       "summary_de": "Health systems need documented evidence that a tool works for their patients, fits their workflow and continues to perform safely...",
       "source_name": "AuntMinnie",
       "source_url": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/16580729/ai-may-reshape-radiology-liability-and-governance",
       "published_at": "2026-12-08T20:55:52+00:00",
+      "category": "Radiologie",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Radiologie Pharma/Pharmaforschung Stellenangebote in Mülheim an der Ruhr (0) - ärztestellen",
+      "summary_de": "Radiologie Pharma/Pharmaforschung Stellenangebote in Mülheim an der Ruhr (0) &nbsp;&nbsp; ärztestellen",
+      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3ZGU2tOaWRqQXk4ejl2S1BjT19yX09HYTAwOExvbXdVdEdGQUc2VjlMRTlNZVZ2Y19YU2lfLVg1TjNIeVRhaGlnZm1IMVRlUGhPSF9pWE5aMVBqVzN6NTNSOE5Jbjg5TXEwZWRVWV91SEtKbkJydkxDcVdqR2VrSU5yZ3piTUw4bExmZ1k5STBEd3JqQTltTW1kQlY0aHhCRXBWNThzaUtvdWlTeWhN?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-08T19:33:17+00:00",
       "category": "Radiologie",
       "tags": [],
       "type": "News"
@@ -152,16 +474,6 @@
       "source_url": "https://www.auntminnie.com/practice-management/article/16580682/mici-q1-2027-radiology-admins-see-cost-confidence-rise",
       "published_at": "2026-12-08T18:35:54+00:00",
       "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Was Hessen gegen den Mangel in der Pflege tun will - FAZ",
-      "summary_de": "Was Hessen gegen den Mangel in der Pflege tun will &nbsp;&nbsp; FAZ",
-      "source_name": "\"site:faz.net medizin\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRENwR29CT1ktRG1qdEQ3d25JTWFNMzV3dS1oZHAyRGxlT3pqRVJoM1J5bm1WaDJKZGpJVnd0a2dfUF9KclRuZGIwRnBqZldtVWRfUjVoVjJkMjZXU29NRkNreGFQMjd0bmVSUUZSanZZN2Z3bWhsRW1QWDROU1JFbTZBc2hOajk0bTBDMXVPaDdNNk85R3d1OFk0ZGFWMkxsNmtmWllzb2RySE44a3lFaDJMcEV0cmJUelViV1RWYw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-08T17:42:08+00:00",
-      "category": "Versorgung",
       "tags": [],
       "type": "News"
     },
@@ -228,16 +540,6 @@
       "type": "News"
     },
     {
-      "title": "Zu einem Lieferengpass gibt es eine neue Mitteilung:",
-      "summary_de": "Typ: Endemeldung Arzneimittel: Atorvastatin Aristo 80 mg Filmtabletten pU: Aristo Pharma GmbH",
-      "source_name": "RSS-Feed BfArM/PEI(ohne Humanimpfstoffe): Lieferengpassmeldungen",
-      "source_url": "https://anwendungen.pharmnet-bund.de/lieferengpassmeldungen/faces/public/meldungen.xhtml",
-      "published_at": "2026-12-08T15:29:03+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Kooperation mit Shop Apotheke: Allianz sieht gleiche Berechtigung von Apotheken und Versendern",
       "summary_de": "Der Versicherungskonzern Allianz kooperiert mit dem niederl&auml;ndischen Versandh&auml;ndler Shop Apotheke. Nach Kritik erkl&auml;rt die Allianz, dass der Versandhandel die gleiche Berechtigung wie die Apotheken vor Ort habe.",
       "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
@@ -254,16 +556,6 @@
       "source_url": "https://www.pharmazeutische-zeitung.de/sauberes-wasser-weniger-infekte-172563/",
       "published_at": "2026-12-08T15:15:09+00:00",
       "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Penzberg: Krankenhaus wird sektorenübergreifende Versorgungseinrichtung – mit 36 Betten - SZ.de",
-      "summary_de": "Penzberg: Krankenhaus wird sektorenübergreifende Versorgungseinrichtung – mit 36 Betten &nbsp;&nbsp; SZ.de",
-      "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSmNMb25YX2ZhM0FFbzl5YXRQNXhFTHptaUVRc09VSTZPMFFONTlRa1l5U2lLb0pZM0VYaFVPM1lsa2lSQjZTV0x3Vl9SUlJnRE5CdEhfdlc3eFhqMXM5V3gzcUpCdGQ0eXktUGlkdlVIWVdTMk51VVVHZVVjMDEyVEg2cnFJRXlJS1FadjA4TW5GVEsxZmZEMkVCdkFXeVJxTkFmb2tralpQUXNhckduS3diYm43RkNuSWtmNHZjbnNZdm45LVZaYVhrbjhkR1hrZ1BMZTItRVAwdmNoVzBJbHRaMGFIOFNPeHRSdHRWSHV4LW1GZ0FaeHZha1FFdnc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-08T15:01:49+00:00",
-      "category": "Versorgung",
       "tags": [],
       "type": "News"
     },
@@ -318,31 +610,11 @@
       "type": "News"
     },
     {
-      "title": "Avian influenza: detections in birds rising in Europe and expected to remain high",
-      "summary_de": "Detections of highly pathogenic avian influenza have been rising in Europe since wild birds began their autumn migration. Scientists expect detections to remain high in the coming weeks.",
-      "source_name": "EFSA | News",
-      "source_url": "https://www.efsa.europa.eu/en/news/avian-influenza-detections-birds-rising-europe-and-expected-remain-high",
-      "published_at": "2026-12-08T13:35:29+00:00",
-      "category": "Europa",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Diphtherie: Auffrischimpfung alle zehn Jahre",
       "summary_de": "Die Diphtherie geh&ouml;rt zu den impfpr&auml;ventablen Erkrankungen. Dennoch erkranken jedes Jahr Menschen in Deutschland. In Berlin gibt es derzeit mit zehn Erkrankungen deutlich mehr F&auml;lle als zuletzt. Der Impfrat ruft auf, den Impfstatus zu &uuml;berpr&uuml;fen.",
       "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
       "source_url": "https://www.pharmazeutische-zeitung.de/auffrischimpfung-alle-zehn-jahre-172552/",
       "published_at": "2026-12-08T13:30:00+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund ist neuer Ministerpräsident",
-      "summary_de": "Die Abgeordneten im Magdeburger Landtag haben den AfD-Kandidaten Ulrich Siegmund zum Ministerpr&auml;sidenten gew&auml;hlt. Siegmund erhielt f&uuml;nf Stimmen mehr, als seine Fraktion Sitze hat.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/afd-kandidat-siegmund-ist-neuer-ministerpraesident-172553/",
-      "published_at": "2026-12-08T13:01:42+00:00",
       "category": "Wirtschaft",
       "tags": [],
       "type": "News"
@@ -368,32 +640,12 @@
       "type": "News"
     },
     {
-      "title": "Pilotprojekt W1 startet: Informiert durch die Wechseljahre",
-      "summary_de": "In Bayern startet bald das Pilotprojekt &raquo;W1 &ndash; Wechseljahresberatung&laquo;. Die Projektleiterin erkl&auml;rt der PZ in einem Interview das Ziel: Die Beratung soll klimakterische Beschwerden lindern und Folgeerkrankungen vorbeugen.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/informiert-durch-die-wechseljahre-172537/",
-      "published_at": "2026-12-08T12:30:00+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Umsetzung der einnahmeorientierten Ausgabenpolitik – Dr. Klaus Reinhardt im Interview – Pflegeneuordnungsgesetz auf dem Prüfstand",
       "summary_de": "Die neue Ausgabe von ersatzkasse magazin. beleuchtet die Auswirkungen der einnahmeorientierten Ausgabenpolitik auf die GKV-Finanzen. Weitere Themen sind ein Interview mit Bundesärztekammer-Präsident Dr. Klaus Reinhardt sowie die Reform der Pflegeversicherung.",
       "source_name": "vdek - Verband der Ersatzkassen e. V.",
       "source_url": "https://www.vdek.com/presse/pressemitteilungen/2026/ersatzkasse-magazin-ausgabe-6-2026-umsetzung-der-einnahmeorientierten-ausgabenpolitik.html?pk_campaign=rss",
       "published_at": "2026-12-08T12:17:00+00:00",
       "category": "Gesundheitspolitik",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Prävention und Resilienz: »Gesundheit neu denken« – aber wie?",
-      "summary_de": "Ausgaben f&uuml;r Pr&auml;vention rentieren sich, Ausgaben f&uuml;r Forschung st&auml;rken den Standort, Investitionen in Resilienz machen uns unabh&auml;ngiger &ndash; und gleichzeitig klagen alle &uuml;ber ein schon zu teures Gesundheitssystem. Daran kam auch die nicht eben bescheiden betitelte Veranstaltung &raquo;Gesundheit neu denken&laquo; nicht vorbei.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/gesundheit-neu-denken-aber-wie-172549/",
-      "published_at": "2026-12-08T11:55:09+00:00",
-      "category": "Wirtschaft",
       "tags": [],
       "type": "News"
     },
@@ -408,12 +660,12 @@
       "type": "News"
     },
     {
-      "title": "Neuer Abrechnungsweg: pDL-Abrechnung ab 1. Januar über Krankenkassen",
-      "summary_de": "Die ABDA macht darauf aufmerksam, dass sich das Abrechnungsverfahren ab dem 1. Januar 2027 &auml;ndert. Statt &uuml;ber den Nacht- und Notdienstfonds werden erbrachte pDL den jeweiligen Krankenkassen in Rechnung gestellt. Zugleich fordert der DAV ein besseres Honorar.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/pdl-abrechnung-ab-1-januar-ueber-krankenkassen-172546/",
-      "published_at": "2026-12-08T11:20:09+00:00",
-      "category": "Wirtschaft",
+      "title": "Gojibeeren gesund? Wirkung, Risiken und Nährwerte - DAK-Gesundheit",
+      "summary_de": "Gojibeeren gesund? Wirkung, Risiken und Nährwerte &nbsp;&nbsp; DAK-Gesundheit",
+      "source_name": "\"site:dak.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNm0xOGk3U0R0bC1zN01VbG8wc1FIRWpIeEJLZFlINm1PUmE0Q2pQaDJHMS1WSktqQV9peDJEenN2a00zSVJVRnJzV0pfSXR5SElIRWF2d1Z6bjRROTZBb0hVMkdDaEZCbjBKbTc0SEdlTEM1WjNONEt3eU82Ni0yTjhmWlY?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-08T11:20:16+00:00",
+      "category": "News",
       "tags": [],
       "type": "News"
     },
@@ -424,16 +676,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWWp4Uk9tTkxtZjJUNTc1TlZXM2c4d1RheWhkVjliSmRIRDlDX1BLUnlNd1FVcmk2U25CZTY1UUFRTWdka0RDQzFTbmpyV1FWSDdHdl8tZkk4V1NEby16eElUZUdJUHBXVExBM2I4dnBfaEpoUF8xcnF3WlNqZmJ5RkZRX2lwY0tONG1SM2g4TkJoYldnelIzNWxYOGlhS2hDWG9UMmZGNkw0TVpaOW5EbUFzWGFObmRqMUEtbmxzajhaNmR0U3ZELTdxTnI2bDFGZ2NHYzNieDBXSTAzQ2FRVw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-08T11:14:08+00:00",
       "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Änderungsanträge zum PNOG: Ausnahme von Zulassungspflicht geplant",
-      "summary_de": "Mit dem Pflegeneuordnungsgesetz (PNOG) gibt es auch neue Vorgaben f&uuml;r Apotheken. Konkret soll unter Umst&auml;nden eine zulassungsfreie Herstellung von Arzneimitteln f&uuml;r Praxis- und Stationsbedarf m&ouml;glich sein. Das sehen die &Auml;nderungsantr&auml;ge f&uuml;r das PNOG vor.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/ausnahme-von-zulassungspflicht-geplant-172545/",
-      "published_at": "2026-12-08T11:05:39+00:00",
-      "category": "Wirtschaft",
       "tags": [],
       "type": "News"
     },
@@ -468,76 +710,6 @@
       "type": "News"
     },
     {
-      "title": "Neue Primärversorgung: Überweisung oder selbst zahlen",
-      "summary_de": "Mit dem geplanten Prim&auml;rversorgungssystem soll es eine effizientere Patientensteuerung geben. F&uuml;r Facharzttermine sollen sich gesetzlich Versicherte nach Pl&auml;nen von Bundesgesundheitsminister Carsten Linnemann (CDU) mittelfristig eine &Uuml;berweisung holen m&uuml;ssen &ndash; oder die Behandlung selbst zahlen.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/ueberweisung-oder-selbst-zahlen-172544/",
-      "published_at": "2026-12-08T10:50:08+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "»taz«-Kommentar: Autorin spricht von Magie in Apotheken",
-      "summary_de": "Wenn Arzneimittel nicht lieferbar sind, beginnt f&uuml;r Apothekenteams oft eine langwierige Suche nach Alternativen. In einem Kommentar w&uuml;rdigt eine &raquo;taz&laquo;-Journalistin den t&auml;glichen Einsatz der Apotheken und bezeichnet ihre Arbeit als nahezu magisch.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/autorin-spricht-von-magie-in-apotheken-172541/",
-      "published_at": "2026-12-08T10:05:09+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Parteitag in Berlin: ABDA mit Stand bei den Grünen",
-      "summary_de": "Die ABDA war am vergangenen Wochenende mit einem eigenen Stand auf dem Bundesparteitag der Gr&uuml;nen vertreten. Die Bundesvereinigung tauschte sich unter anderem &uuml;ber die geplante Erh&ouml;hung der Arzneimittelzuzahlungen und die Notfallreform aus.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/abda-mit-stand-bei-den-gruenen-172533/",
-      "published_at": "2026-12-08T09:35:09+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Nagelpilz: Was tun, damit der Nagellack nicht eintrocknet?",
-      "summary_de": "Die AMK erhielt allein in diesem Jahr fast 40 Beanstandungen zu wirkstoffhaltigen Nagellacken gegen Nagelpilz. Manche Fl&auml;schchen lie&szlig;en sich nicht &ouml;ffnen, zum Teil schon vor der ersten Anwendung.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/was-tun-damit-der-nagellack-nicht-eintrocknet-172531/",
-      "published_at": "2026-12-08T09:30:00+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Gesundheitsversorgung: BÄK-Präsident warnt vor AfD-Regierung",
-      "summary_de": "Vor der f&uuml;r heute geplanten Ministerpr&auml;sidentenwahl in Sachsen-Anhalt hat die Bundes&auml;rztekammer (B&Auml;K) vor m&ouml;glichen Auswirkungen einer AfD-gef&uuml;hrten Landesregierung auf die Gesundheitsversorgung gewarnt. CDU, SPD und Gr&uuml;ne haben sich derweil auf eine gemeinsame Kandidatin geeinigt, mit der ein Sieg des AfD-Mannes Ulrich Siegmund verhindert werden soll.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/baek-praesident-warnt-vor-afd-regierung-172528/",
-      "published_at": "2026-12-08T08:05:09+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Wechseljahre: Mehr Unterstützung gefordert",
-      "summary_de": "Mit den Wechseljahren steigt das Risiko f&uuml;r eine Reihe von Krankheiten. Gerade in dieser Lebensphase kann Pr&auml;vention viel bewirken. Doch daf&uuml;r braucht es eine bessere Gesundheitsversorgung, fordert die Deutsche Menopause Gesellschaft.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/mehr-unterstuetzung-gefordert-172416/",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Weiterbildung: Prävention am HV-Tisch",
-      "summary_de": "In der Apotheke ergeben sich tagt&auml;glich Gespr&auml;che rund um die Gesundheit. Eine gute Gelegenheit, um Patienten f&uuml;r Pr&auml;vention zu sensibilisieren und ihre Gesundheitskompetenz zu st&auml;rken. Eine entsprechende Weiterbildung vermittelt das n&ouml;tige Handwerkszeug, um diese Chance gezielt zu nutzen.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/praevention-am-hv-tisch-172488/",
-      "published_at": "2026-12-08T07:00:00+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Trends - Markieren statt kaschieren - Warum Pickelsticker in sind - Gesundheit - SZ.de - SZ.de",
       "summary_de": "Trends - Markieren statt kaschieren - Warum Pickelsticker in sind - Gesundheit - SZ.de &nbsp;&nbsp; SZ.de",
       "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
@@ -558,14 +730,46 @@
       "type": "News"
     },
     {
-      "title": "Lernen braucht Bewegung: Der Kick für akademischen Erfolg",
-      "summary_de": "Sportunterricht schult Aufmerksamkeit und Arbeitsged&auml;chtnis. Besonders gro&szlig; ist der positive Effekt auf die schulische Leistung von Kindern, wenn die Bewegung im Freien stattfindet.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/der-kick-fuer-akademischen-erfolg-172202/",
-      "published_at": "2026-12-08T06:00:00+00:00",
-      "category": "Wirtschaft",
+      "title": "Interventions to treat obesity or insulin resistance during progestin therapy for the primary management of atypical hyperplasia and endometrial cancer",
+      "summary_de": "Interventions to treat obesity or insulin resistance during progestin therapy for the primary management of atypical hyperplasia and endometrial cancer",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD016395/null",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "category": "Studie",
       "tags": [],
-      "type": "News"
+      "type": "Studie"
+    },
+    {
+      "title": "Prostate‐specific membrane antigen positron emission tomography/computed tomography (PSMA‐PET/CT) imaging for the primary staging of prostate cancer",
+      "summary_de": "Prostate‐specific membrane antigen positron emission tomography/computed tomography (PSMA‐PET/CT) imaging for the primary staging of prostate cancer",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD015189/null",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [
+        "Radiologie"
+      ],
+      "type": "Studie"
+    },
+    {
+      "title": "Indications and timings for caffeine cessation in preterm infants",
+      "summary_de": "Indications and timings for caffeine cessation in preterm infants",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD015802.pub3/null",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
+      "title": "Immunoglobulin replacement to prevent infections in people with haematological malignancies and haematopoietic stem cell transplantation",
+      "summary_de": "Immunoglobulin replacement to prevent infections in people with haematological malignancies and haematopoietic stem cell transplantation",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD015719.pub2/null",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
     },
     {
       "title": "Two new mobile systems, one portfolio strategy: Why Carestream is deepening Its investment in DR",
@@ -628,36 +832,6 @@
       "type": "News"
     },
     {
-      "title": "Feminismus und Medien: Emma – eine umstrittene Ikone",
-      "summary_de": "Mit dem Ende der Printausgabe der &raquo;Emma&laquo; verschwindet eine Zeitschrift, die auch gesundheitspolitische Debatten &uuml;ber Frauen, Medizin und Versorgung &uuml;ber Jahrzehnte mitgepr&auml;gt hat.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/emma-eine-umstrittene-ikone-172519/",
-      "published_at": "2026-12-07T17:00:00+00:00",
-      "category": "Versorgung",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "KBV kritisiert Apotheken : »Knapp über laienmedizinischem Niveau«",
-      "summary_de": "Die Kassen&auml;rztliche Bundesvereinigung (KBV) sparte bei ihrer Vertreterversammlung nicht mit Kritik an den neuen Kompetenzen der Apotheken. KBV-Chef Andreas Gassen nutzte au&szlig;erdem die Gelegenheit, um noch einmal seine umstrittenen Aussagen zu Selbstzahlerterminen zu verteidigen.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/knapp-ueber-laienmedizinischem-niveau-172521/",
-      "published_at": "2026-12-07T16:00:00+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Newcastle-Virus: Tote Tauben in Mannheim mit Virus infiziert",
-      "summary_de": "In Mannheim sind tote Tauben entdeckt worden. Einige mit einem hochansteckenden Virus, andere wurden laut Stadt vergiftet. Was bisher bekannt ist &ndash; und was es mit der Newcastle-Krankheit auf sich hat.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/tote-tauben-in-mannheim-mit-virus-infiziert-172512/",
-      "published_at": "2026-12-07T16:00:00+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Mitarbeiter (m/w/d) Patientenverwaltung Karl-Hansen-Klinik - SZ-Stellenmarkt",
       "summary_de": "Mitarbeiter (m/w/d) Patientenverwaltung Karl-Hansen-Klinik &nbsp;&nbsp; SZ-Stellenmarkt",
       "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
@@ -678,54 +852,12 @@
       "type": "News"
     },
     {
-      "title": "Umfrage: Krisenvorsorge ist in Apotheken selten Thema",
-      "summary_de": "Konzepte f&uuml;r den Ernstfall gibt es, aber im Apothekenalltag spielt Krise keine gro&szlig;e Rolle. Laut einer Umfrage sind Gespr&auml;che &uuml;ber den Kriseneinsatz, Notfall&uuml;bungen oder die Einbindung in Katastrophenschutzstrukturen eher die Ausnahme. In einem Punkt sehen sich die meisten Apotheken aber gut aufgestellt.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/krisenvorsorge-ist-in-apotheken-selten-thema-172513/",
-      "published_at": "2026-12-07T15:20:00+00:00",
-      "category": "Versorgung",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Neue Medikamente: EU-HTA könnte Nutzenbewertung in Deutschland erschweren",
-      "summary_de": "Die europ&auml;ischen Staaten wollen den Nutzen neuer Medikamente bald auf EU-Ebene bewerten (EU-HTA). Die gemeinsamen klinischen Bewertungsberichte sollen Doppelarbeit vermeiden und den Patienten einen schnelleren Zugang zu neuen Arzneimitteln gew&auml;hren. Doch in der Praxis k&ouml;nnte es Probleme geben.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/eu-hta-koennte-nutzenbewertung-in-deutschland-erschweren-172520/",
-      "published_at": "2026-12-07T15:10:49+00:00",
-      "category": "Europa",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Krankenkassen: GKV-Finanzen vorerst stabilisiert – kein Grund zur Entwarnung",
-      "summary_de": "Das BMG gab die Finanzentwicklung der Gesetzlichen Krankenversicherung (GKV) f&uuml;r das erste bis dritte Quartal 2026 bekannt. W&auml;hrend Gesundheitsminister Linnemann vor weiterhin steigenden Kosten warnt, sieht der GKV-Spitzenverband erste positive Entwicklungen.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/gkv-finanzen-vorerst-stabilisiert-kein-grund-zur-entwarnung-172514/",
-      "published_at": "2026-12-07T15:00:00+00:00",
-      "category": "Gesundheitspolitik",
-      "tags": [
-        "Wirtschaft"
-      ],
-      "type": "News"
-    },
-    {
       "title": "Decision: Suspended and revoked licences and registrations for manufacturers and wholesalers of medicines and ingredients",
       "summary_de": "Public list of companies in the UK who have had their licence/registration to manufacture or wholesale medicines/ingredients revoked or suspended.",
       "source_name": "Medicines and Healthcare products Regulatory Agency - Activity on GOV.UK",
       "source_url": "https://www.gov.uk/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
       "published_at": "2026-12-07T14:48:09+00:00",
       "category": "Europa",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Gesetzliche Verankerung: Schleswig-Holstein stärkt Rolle der Krankenhausapotheker",
-      "summary_de": "Der neue &sect; 34 des schleswig-holsteinischen Krankenhausgesetzes sieht vor, dass k&uuml;nftig in jeder Klinik Apothekerinnen und Apotheker als Beratungspersonen zur Verf&uuml;gung stehen. Die ADKA sieht darin einen wichtigen Beitrag zur Verbesserung der Patientensicherheit.",
-      "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
-      "source_url": "https://www.pharmazeutische-zeitung.de/schleswig-holstein-staerkt-rolle-der-krankenhausapotheker-172517/",
-      "published_at": "2026-12-07T14:45:00+00:00",
-      "category": "Wirtschaft",
       "tags": [],
       "type": "News"
     },
@@ -756,16 +888,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcmJLYjRSR1FxUlNzT0NQZHhPTkh3ZUMzTzB4T20yOEJZemRBMXF5b0h5dzRwaGg0cFJ5LTNOSnJHQ1NaSUJLejdrZFFnWjY3bEF1bm04OXlPSXNQWW5EU2gwRktiYkw3eXpYZkFtdG54YjIxS3FXOElvb1Z3eGJZNUpzRllOTmVCN3JfaEF3d1ZDZV9scG9XRzZCb294akczNjd0Z1U5TkVCZmJFY1BmVFVmX3NNd04xQUtvTGE2VGFUODZLdVZZOW82dV9LNWVEMTBQT241dlpOaFE1a2EyN09udkRLUFdGbjVR?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-07T14:07:16+00:00",
       "category": "Versorgung",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Seltene Krankheit - Gegen Diphtherie geimpft? Experten raten zu Impf-Check - Gesundheit - SZ.de - SZ.de",
-      "summary_de": "Seltene Krankheit - Gegen Diphtherie geimpft? Experten raten zu Impf-Check - Gesundheit - SZ.de &nbsp;&nbsp; SZ.de",
-      "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOX2NkdHVRZ3VvOVhOWllzTnRMMy1yMTV5R29yZXJKRXh0UkpXYUhrbk5JeVZ1c1h4Ul9yYUJ5VS1zYTZLZldSUERUTlRWWEpIbWlUTTlRZVBhblZsWHJKWFNmTHdRSFlKVW1rWmxQdm5reVRJUi1kU2FwekpBYzJaVFdRcHhpNVI0N1JLdlZ4LUNMVUdiRXV4VXVEdmROZHdfc3E0R0otcW84Ul9iYWROTkxOc2dvX1RYVVNDQnQ1cDdYSDlwbEFhREZobS1fNm5zcUJael9HWXZzSnlVUEV5ekhTTG5fU1kzYjBTU1hsdXl0UQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-07T13:59:42+00:00",
-      "category": "News",
       "tags": [],
       "type": "News"
     },
@@ -853,6 +975,16 @@
       "type": "News"
     },
     {
+      "title": "(Ultra‐)long‐acting insulin analogues for people with type 1 diabetes mellitus: a network meta‐analysis",
+      "summary_de": "(Ultra‐)long‐acting insulin analogues for people with type 1 diabetes mellitus: a network meta‐analysis",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD013498.pub3/null",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
       "title": "DAK-Gesundheit: Rauschtrinken bei jungen Menschen nimmt wieder zu - tagesschau.de",
       "summary_de": "DAK-Gesundheit: Rauschtrinken bei jungen Menschen nimmt wieder zu &nbsp;&nbsp; tagesschau.de",
       "source_name": "\"site:tagesschau.de gesundheit\" - Google News",
@@ -893,32 +1025,12 @@
       "type": "News"
     },
     {
-      "title": "»Komasaufen«: Jugendliche landen wieder öfter mit Alkoholvergiftung im Krankenhaus - DIE ZEIT",
-      "summary_de": "»Komasaufen«: Jugendliche landen wieder öfter mit Alkoholvergiftung im Krankenhaus &nbsp;&nbsp; DIE ZEIT",
-      "source_name": "\"site:zeit.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWMxVmRWUGh4VldZYXdXZDJuY2ZucFhQNGR6bTBEMmpGUXdDNVZlelZ5TUIxTGNqR1ZlZXpWbVNVQkRaeHJGWjVpNHNXVUxfNWI1d1E3RkdPc1JJeDhES0h2djZ5THpPTjNGOEFxNUdCaWhsV1pGU1FhR2ZJS1puYzNTR3M0SU5yRlpzZVNUWUx5b0VVU25ESXg2X3hJQkt6OS1HMQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-06T07:54:24+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Alkoholexzesse junger Menschen - Wieder häufiger Komasaufen bei Kindern und Jugendlichen - Gesundheit - SZ.de - SZ.de",
       "summary_de": "Alkoholexzesse junger Menschen - Wieder häufiger Komasaufen bei Kindern und Jugendlichen - Gesundheit - SZ.de &nbsp;&nbsp; SZ.de",
       "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUnFPeHFiUktnUG0tTzRmQVVfX0FCR2ZUU0V1OXp0WldTdV9oUkNMaXhuRm5RR1dUa09sQVptX2drNmtVOGNPZHJlamdrNUVYbnpNU3FVZ2hMXy1hVlhuU1VDMmxmMkpPTFVRNnpWT2o3T2p2TTk3eWZsQnZBMHByYmJvR2lXM0M2b0pUSzZpTGQ1anlMM0dGeFJYWXNQYzFrSFJmV1IyTlNCUDVidUU2alJIVFpjRk1nLUdITmxYblhkQ1gwUlhLenpJYUxxTUlVNkZiV25aQ1RJaTdLY3RNS0hPSUxtcWZjOHBzREtBMUwzQzhwR0dMQnpRM1ZvczVQREFFQTZqdw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-06T04:00:20+00:00",
       "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Versorgung: Vor der Reform: Deutlich mehr neue Pflege-Anträge - DIE ZEIT",
-      "summary_de": "Versorgung: Vor der Reform: Deutlich mehr neue Pflege-Anträge &nbsp;&nbsp; DIE ZEIT",
-      "source_name": "\"site:zeit.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNczFQRV9jX00xVzF1UENtV0ZTeEZlaVdnN2w4SVJoRGl2LWY4TWNBYV9xVEpDN2ZZRzFzRnBjMTZwSGZGY2FpeWlhaVRBekhOMENSOWRHZ2UzbWF6ckJ0NzM1MHdrLXM1b3loaXJFUENsZmJQT2U0encyWE45M2lFclRodDVla0l5N1R2djZn?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-06T03:15:04+00:00",
-      "category": "Versorgung",
       "tags": [],
       "type": "News"
     },
@@ -973,10 +1085,10 @@
       "type": "News"
     },
     {
-      "title": "Trump Watch: Essen, Gesundheit, Wohnen in Trumps USA: große Einschnitte ab Januar - Handelsblatt",
-      "summary_de": "Trump Watch: Essen, Gesundheit, Wohnen in Trumps USA: große Einschnitte ab Januar &nbsp;&nbsp; Handelsblatt",
+      "title": "Essen, Gesundheit, Wohnen in Trumps USA: Große Einschnitte ab Januar – eure Wunschfolge zum Trump-Watch-Jubiläum - Handelsblatt",
+      "summary_de": "Essen, Gesundheit, Wohnen in Trumps USA: Große Einschnitte ab Januar – eure Wunschfolge zum Trump-Watch-Jubiläum &nbsp;&nbsp; Handelsblatt",
       "source_name": "\"site:handelsblatt.com \"Gesundheitspolitik\" ODER Gesundheitswirtschaft\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMDF3eDg1RWEySnhDUDQyU2F3dkdna1hzemdPa21fcGFldGtuakRnb3luVHJHV0FoSDZNRzVJeFNOUktlLVFQSEZIN2NTZUFKUDNJVnhGTkdZaHRTdjBHME1Wdy1JRXBsNWN3d2QyNURxUlQ4eDFQX0tWd3dnb1BlaDE2aE5md01pWGxEMVJtZ3JDMUt0UGFUV1BNeXBXRURmTnVMYVN5ZTJLd3FtelZ5WnpQU2lfNVV6OEJ4UHBObHgwNlFlb2JDVmtWbkFpcjdYWWtGRlV1SHZxdjZzY3AtbzJR?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPRGFSTDJwM1Npc0F3akV6Tk5OWWJObVhSVnhiT0E5RFY1cmtpa3hncXJPcmRIem9wblprUzk5SmFiY0NvamZISTdpbEN2YTg3TmVEcndtdGxUam5KMk1VOTEzZE5kOXlHNEFPTWhpUDdLbGQtVC1oaE9YTkJuLXZIZlk4M2ZiMGYtektSRW9CbGdOcjk5MVRFTldUYlo4RklkaV9LOVBnZi1HbWtYUkdYRTVFc1JNM2FlR3ptbmo0bjloYklGT3o3RXp5TDh2SFRnaFZzV2xKZm5OQTZHVG9pbDNHMTlVVjFiOFVuMHRRRmRubXgwaGFWQTE1MlZvZjgtbjY5eUtJbjRiR2tlM0ZFdl9XMDB6TGNjNkM0?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-05T09:22:10+00:00",
       "category": "News",
       "tags": [],
@@ -1089,6 +1201,16 @@
       "type": "News"
     },
     {
+      "title": "Vorauszahlung Zuzahlungsbefreiung - Techniker Krankenkasse",
+      "summary_de": "Vorauszahlung Zuzahlungsbefreiung &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnlpUGV0RWt4Y0o2Ump4djdYbER1ZFYxbEtaOENkX2pyVGpMWkdCZFhrNkJRbHA2eTgxVjUtT3FESmx3aGpZUGkzV2pCR1cybkcxWGN1dU9ucGQ3R25fVFl4SlNNSk9tV1l3SHJDdkZma2tLaU5PanFBcUFvQTNwMjBUaE8?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-04T16:25:34+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
       "title": "Facharzt/Fachärztin (m/w/d) als medizinische Leitung im Geschäftsbereich Gesundheit, Landkreis Helmstedt - SZ-Stellenmarkt",
       "summary_de": "Facharzt/Fachärztin (m/w/d) als medizinische Leitung im Geschäftsbereich Gesundheit, Landkreis Helmstedt &nbsp;&nbsp; SZ-Stellenmarkt",
       "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
@@ -1179,16 +1301,6 @@
       "type": "News"
     },
     {
-      "title": "Nordrhein-Westfalen: Mentale Gesundheit im Klassenzimmer - tagesschau.de",
-      "summary_de": "Nordrhein-Westfalen: Mentale Gesundheit im Klassenzimmer &nbsp;&nbsp; tagesschau.de",
-      "source_name": "\"site:tagesschau.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNjFuM0R4QmZnVDVScHBFT293Q2hnVmRWNU9EYUllaUx1ZlJBaUNrX1BtOGlwZDFuaHlJTUhQamJyNF90dnFWT2xXSkEzQ2V6clp6ZnFNaF9XOWlVRXdvdUVaaThYbktrME1fMHNKN1RGXzFWVmZnREtMTWN5aHUtUkpCV2U4NXozakwyTXdpVVExd2hqS1NwaHRqWGIxLWhKbE00YlRJWE5vbXVzN0xMb1NoTFk2R2RiRDNJVl9UcFlkNTFLWFpPc0hIUWtqbmFMOUtXOHZxQjJ1UQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-04T14:02:00+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Facharzt/Fachärztin (m/w/d) als medizinische Leitung im Geschäftsbereich Gesundheit, Landkreis Helmstedt - FAZ Stellenmarkt",
       "summary_de": "Facharzt/Fachärztin (m/w/d) als medizinische Leitung im Geschäftsbereich Gesundheit, Landkreis Helmstedt &nbsp;&nbsp; FAZ Stellenmarkt",
       "source_name": "\"site:faz.net medizin\" - Google News",
@@ -1243,36 +1355,6 @@
       "type": "News"
     },
     {
-      "title": "Notice: Register of brokers authorised to deal in human medicines",
-      "summary_de": "Current listing of UK brokers authorised to broker human medicines, including company name, registration and address.",
-      "source_name": "Medicines and Healthcare products Regulatory Agency - Activity on GOV.UK",
-      "source_url": "https://www.gov.uk/government/publications/register-of-brokers-authorised-to-deal-in-human-medicines",
-      "published_at": "2026-12-04T12:11:44+00:00",
-      "category": "Europa",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Decision: Medicines: new manufacturing and wholesale dealer licences",
-      "summary_de": "List of sites granted a manufacturer or wholesale dealer licence.",
-      "source_name": "Medicines and Healthcare products Regulatory Agency - Activity on GOV.UK",
-      "source_url": "https://www.gov.uk/government/publications/medicines-new-manufacturing-and-wholesale-dealer-licences",
-      "published_at": "2026-12-04T12:11:43+00:00",
-      "category": "Europa",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Notice: Medicines: terminated and cancelled manufacturing and wholesale dealer licences",
-      "summary_de": "UK companies who have their licence to manufacture or wholesale medicines terminated and cancelled.",
-      "source_name": "Medicines and Healthcare products Regulatory Agency - Activity on GOV.UK",
-      "source_url": "https://www.gov.uk/government/publications/medicines-terminated-and-cancelled-manufacturing-and-wholesale-dealer-licences",
-      "published_at": "2026-12-04T12:11:42+00:00",
-      "category": "Europa",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Tag des Ehrenamtes: Podcast „Am Zahn der Zeit“ aus der Zukunftswerkstatt „MITeinanderREDEN!“ greift Fragen zu Rente, Gesundheit und Mitbestimmung auf",
       "summary_de": "Zum Tag des Ehrenamtes stellen die Deutsche Rentenversicherung Bund und die Ersatzkassen den Podcast „Am Zahn der Zeit“ vor. Darin diskutieren Jugendliche Fragen zu Rente, Gesundheit und Mitbestimmung und bringen ihre Perspektiven zur sozialen Sicherung von morgen ein.",
       "source_name": "vdek - Verband der Ersatzkassen e. V.",
@@ -1315,6 +1397,26 @@
       "type": "News"
     },
     {
+      "title": "Medical interventions for fungal keratitis",
+      "summary_de": "Medical interventions for fungal keratitis",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD016304.pub2/null",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
+      "title": "Vaginal energy‐based devices for genitourinary syndrome of menopause",
+      "summary_de": "Vaginal energy‐based devices for genitourinary syndrome of menopause",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD014743.pub2/null",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
       "title": "Gesundheits- und Krankenpfleger*in (m/w/d) Innere Medizin - FAZ Stellenmarkt",
       "summary_de": "Gesundheits- und Krankenpfleger*in (m/w/d) Innere Medizin &nbsp;&nbsp; FAZ Stellenmarkt",
       "source_name": "\"site:faz.net medizin\" - Google News",
@@ -1355,6 +1457,16 @@
       "type": "News"
     },
     {
+      "title": "Die PIN zur Gesundheitskarte - Techniker Krankenkasse",
+      "summary_de": "Die PIN zur Gesundheitskarte &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1dsaERwUi1oby1fUjMxV05wZFQxZ05yX2JhTmpOZVVYZWc5UzNmLUhOYmsyS1dXOGRpR2I0NkpSZzd6YzRmZW9hZHJMaG1NMW9ueGc1MGd1b3l3c2ducWJmNzByXzMtMVV6UjhEdmVhclBZUDIxZ1lvUjFwa0pTNlhUckZJODBWcHMwVzlzVXh3dm1ILVNlWGJUbE9ydkpUaExablhmeng?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T16:56:39+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
       "title": "Erzieher (m/w/d) für die Kindertagesstätte »Am Schwanenteich«, Gesellschaft für Gesundheit und Pädagogik mbH - SZ-Stellenmarkt",
       "summary_de": "Erzieher (m/w/d) für die Kindertagesstätte »Am Schwanenteich«, Gesellschaft für Gesundheit und Pädagogik mbH &nbsp;&nbsp; SZ-Stellenmarkt",
       "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
@@ -1365,12 +1477,12 @@
       "type": "News"
     },
     {
-      "title": "Versorgung - Zum Facharzt binnen sieben Tagen - wie soll das laufen? - Gesundheit - SZ.de - SZ.de",
-      "summary_de": "Versorgung - Zum Facharzt binnen sieben Tagen - wie soll das laufen? - Gesundheit - SZ.de &nbsp;&nbsp; SZ.de",
-      "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMnRtZ2R2VENsVVUtQU40Tmx4Y1Q4WGhTM1RlTzJ3anQxX20tMVNCTFAwNFZJZmxCanBtT1ZMRTM1QnJrV3JxM2Iyek1zdFRUYmVUVnpteV9taTB3X0pwYVItRnl5VTBmYVc4U0g4V240SWw0MDZQYkVBWHZpRFlXYk5kaDZQWHpTX3FaV1gyVzEzU1hwVklKZDZEWUMxV3djdkpUdWp5NDkwVXZCeEhsazVCWEFvOHF6NkRQS09Ub1BIbDl4SWhuQktRanlTYWdHSzkwWjZ0V25vS3NkR0lnOE9YVl9jdw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-03T14:06:05+00:00",
-      "category": "Versorgung",
+      "title": "Joggen - Laufen - Techniker Krankenkasse",
+      "summary_de": "Joggen - Laufen &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUDZZQ0hyMUtBVkdwc2pkUjQ3em5UdE96aWpPRTBYSTZjN1V5X0pzZmU4VDNqYmlMRGVYalVoYlFpU0JDSDJQdERtS2gwWk96LU5zQnRqeGRRTEpaSk9vV253d3ZSOFJaOW9leWNJV3FhUS05Q3IycGRrSzY1cE5BQ0hhRDE5MWdQOXFWUzdUVHBmZ1BnREJMYzB5cUc0R0dUNDNvTTh2WUJzLUtSNnRqMEhIdF9Bdw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T14:10:51+00:00",
+      "category": "News",
       "tags": [],
       "type": "News"
     },
@@ -1415,6 +1527,26 @@
       "type": "News"
     },
     {
+      "title": "Kuren zur Vorsorge - Techniker Krankenkasse",
+      "summary_de": "Kuren zur Vorsorge &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSmlaZ0xmcGJRZHJ2TkdSSmJDTDdQN1h6RElOMmpxVnZQYUZRX0FFa01xT1dKcHBxS2g2akEtWlI0OENaY1d1VGRBVjBxQ2xqcDRCb0Jsd3lqQXhxTmZUMUJtSDNkQVd2YkpuamQ2ZjJVMG1zbEFwSE1vUG5jUXpHcW83Q1JiX0M3VGpMLWdid2hMWjBhbDc3eGFMcTJzbjJrdThJeWhTWmtSa2hnek5XQmQwY0xNcy03Tm1uOG5UMA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T11:46:37+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Sportarten nach Kategorien - Die Techniker - Techniker Krankenkasse",
+      "summary_de": "Sportarten nach Kategorien - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ1hvaC1EbVhyVDFja2Z1RHpPcWw0VTE0QUUxU2h1em1JemhSdjdZbEUwcHByT2Zoc2VjOXZZa0d4cjg4cEloWlE0ZlJSMGg5X3pZTGdiYnlCaW9iZUU2N1BWWTM5REp2dnJZODNkemducmIyVi1GNFNjRWw0dGZnV2locUxxemNvMGJnWkhyVDNQQXNyNFdWX3I1N1NvdktjZUlR?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T10:44:36+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
       "title": "TK-Safe - die elektronische Patientenakte (ePA) in der TK-App - Die Techniker - Techniker Krankenkasse",
       "summary_de": "TK-Safe - die elektronische Patientenakte (ePA) in der TK-App - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
       "source_name": "\"site:tk.de\" - Google News",
@@ -1425,11 +1557,21 @@
       "type": "News"
     },
     {
-      "title": "TK-Chef Baas gibt Statement zur Termingarantie | Die Techniker - Presse & Politik - Techniker Krankenkasse",
-      "summary_de": "TK-Chef Baas gibt Statement zur Termingarantie | Die Techniker - Presse & Politik &nbsp;&nbsp; Techniker Krankenkasse",
+      "title": "Ableitende Inkontinenz-Hilfsmittel - Die Techniker - Techniker Krankenkasse",
+      "summary_de": "Ableitende Inkontinenz-Hilfsmittel - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
       "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOTNXbjc1cDc1ZXJrSVpqbmhQTS03VFJHbFo3cl80Mmd3dlM3a0NXclNwUWJ4UEplV1ZGMHpSaFlhVlUwMnNZenpfN1JwU2JIZVRFZkhTd2t4U3VvSHZQaEJ6QnBmaGVDclgwcVdvZU5odHJzX2s5VGdoY3oyQ2tVeW5DN3BOMUJYaTFCRFNVQzFnYkMxaVNibw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-03T10:00:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTJDZmNpZXZNRDJzVjM1akVsSWFia21zXy0zUTFkOW5qektkejFVeVVDQ0NBMFhjY2M0N243bmVhb3MyaDFYXzJKTnd2Z05ERlNmNDBDYTJTM01BSE5GU2lUZTNoWGtoQWxVN3I1dmxvVWZZcEcybl92TmVzVVpNendFZ0ZZeUh6V3MxOUZuODJjWmVqdFNMb05FY0hmdk0yX1VfSndyM2ZCWWNnMWg0elZ6a1lPZU54?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T10:37:43+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Reha - ambulant und stationär - Die Techniker - Techniker Krankenkasse",
+      "summary_de": "Reha - ambulant und stationär - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSHNQMW1JM2FDZlFDc0laZE5maFJuVndLcHBBX3RXRzYwaklEVHZpazZQbTJJNERxWWtneDRyTmtKdnMwQW05SGJIbUFlZ0hpQlM1U1YyV1FhQmNsMFhCclJMVkd1VXZ4TEJEY2ppSndwU0VVWEFJeWZQUmZWTmJidlk2c2dHMU9aYlVoakZxUlRyX0VselljRG1fb1A0OFZXZmRoTUdBT0IzVDltbGp0ZzhXT19waTBTQ3FDWlFn?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T10:22:33+00:00",
       "category": "News",
       "tags": [],
       "type": "News"
@@ -1465,21 +1607,21 @@
       "type": "News"
     },
     {
-      "title": "TK-Gesundheitskurse - Techniker Krankenkasse",
-      "summary_de": "TK-Gesundheitskurse &nbsp;&nbsp; Techniker Krankenkasse",
+      "title": "Arzneimittel - Rezept, Rechnungen & Übersicht - Die Techniker - Techniker Krankenkasse",
+      "summary_de": "Arzneimittel - Rezept, Rechnungen & Übersicht - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
       "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2dmN1pDbnpzd0ZaLVJab3dhUXZaNWw3LVl5cFhXdzdIdHBzb0o2bUNFbktFYm1hcnFHaFJrVVAxc2tfOE9RWGJqMU1pQjdqWFpoaU1MQllRVDVsbkszZDJ0X0NpbGxYemRUek91dXM4WmR4ZTI0M3cxUlJWRFBIeA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-03T09:58:14+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQakdyNl93aHdQU09xaC11QkN2RVdmcHBmcTFXcjNZaVZEU3MxUjI4YWtKdkxzVU5hUGFKM0hFRlFaYUplcENWZjZmdmsxeGVyd2hsOVBob0NzdHJ2bk4xQWhWVmdhZkNDNUhCSFNQNkJuWUhxNHQ1cDByX0d5eWtaaA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T09:58:17+00:00",
       "category": "News",
       "tags": [],
       "type": "News"
     },
     {
-      "title": "Erkrankungen - Behandlung und Leistungen - Die Techniker - Techniker Krankenkasse",
-      "summary_de": "Erkrankungen - Behandlung und Leistungen - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
+      "title": "TK-Gesundheitskurse - Techniker Krankenkasse",
+      "summary_de": "TK-Gesundheitskurse &nbsp;&nbsp; Techniker Krankenkasse",
       "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ0dvekxNellSQmJlNzZBdmlWTmhNYjBOX2VlM1RXdG1ZMlNGendVYUVycE1Tb2ZHNGRHSmpVLTBfcFR5aXJReUxuWmF4NG9lcDg0S1BTMkFSdklMVjJjQ2pOTXVnSkNfRTROd1ZSanNHYVpCU1BoRzZRTVoyM1JYSg?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-03T09:58:13+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2dmN1pDbnpzd0ZaLVJab3dhUXZaNWw3LVl5cFhXdzdIdHBzb0o2bUNFbktFYm1hcnFHaFJrVVAxc2tfOE9RWGJqMU1pQjdqWFpoaU1MQllRVDVsbkszZDJ0X0NpbGxYemRUek91dXM4WmR4ZTI0M3cxUlJWRFBIeA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T09:58:14+00:00",
       "category": "News",
       "tags": [],
       "type": "News"
@@ -1537,6 +1679,16 @@
       "type": "News"
     },
     {
+      "title": "Community health worker‐led interventions for hypertension",
+      "summary_de": "Community health worker‐led interventions for hypertension",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD016048.pub2/null",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
       "title": "Radiologie & Nuklearmedizin bei Krebs | OZ Bonn/Rhein-Sieg - Die Johanniter",
       "summary_de": "Radiologie & Nuklearmedizin bei Krebs | OZ Bonn/Rhein-Sieg &nbsp;&nbsp; Die Johanniter",
       "source_name": "\"site:johanniter.de radiologie\" - Google News",
@@ -1547,20 +1699,10 @@
       "type": "News"
     },
     {
-      "title": "Bremen: Feuer in Krankenhaus – ein Toter, zahlreiche Verletzte - Spiegel",
-      "summary_de": "Bremen: Feuer in Krankenhaus – ein Toter, zahlreiche Verletzte &nbsp;&nbsp; Spiegel",
-      "source_name": "\"site:spiegel.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV0RQdjZmUjFNdWJHSVY3REt6Q25yOThrUmpZMlFxVTFVN2dsejFZTHZ2TUo3amJPa004NjN3SlhJNF9sWWYtY1FjYXpuUzk3VDE2ZnVjS2RFa2hncnlCRGNKeXhUcVh5UC11bVZIZ3FLa2lrejg2NHotbFQtWktqZE14bS02Vi1wYi1QYk1sYmRkb2NScFVHZ1piR3VUekcxZGJDZFBHSXYwamdlMWNjUjBQMGRRYjJaZGVTZlhMbzVDOGUwUFdTRQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-02T23:03:00+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Tumorkonferenz Johanniter-Krankenhaus | OZ Bonn/Rhein-Sieg - Die Johanniter",
       "summary_de": "Tumorkonferenz Johanniter-Krankenhaus | OZ Bonn/Rhein-Sieg &nbsp;&nbsp; Die Johanniter",
       "source_name": "\"site:johanniter.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVlYwRUJqQ29Odzc4VmRZNUp5QnlfZjZYZ2tVLUpnX1V1UXh4VE5Vdl9zdzE0UV9CYVdiRDBLNlhGSXZWYWxDbTMydmY3ajFTYjlydFpnWVAwaEdWbmRjQ0pPZjBCNnE3RGRQYVphSVRGcDRiZjZVOTdVUENyUHBWbHZRbTZsN24yczBnYVo5STJGSGFZaDcxOFk1ZmdKbnFZdUw2QThEX2Z0Si1DQjhNQXRlVjlvVk5pVmdSOVVSQkp1akExaWZYUWtFOHZibzNUZm1JeVFTYnpuQkhpRFRMTXgwaHdxWlNJUlAtV2k0YnhGWUxDUnBFSmR4bw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVlYwRUJqQ29Odzc4VmRZNUp5QnlfZjZYZ2tVLUpnX1V1UXh4VE5Vdl9zdzE0UV9CYVdiRDBLNlhGSXZWYWxDbTMydmY3ajFTYjlydFpnWVAwaEdWbmRjQ0pPZjBCNnE3RGRQYVphSVRGcDRiZjZVOTdVUENyUHBWbHZRbTZsN24yczBnYVo5STJGSGFZaDcxOFk1ZmdKbnFZdUw2QThEX2Z0Si1DQjhNQXRlVjlvVk5pVmdSOVVSQkp1akExaWZYUWtFOHZibzNUZm1JeVFTYnpuQkhpRFRMTXgwaHdxWlNJUlAtV2k0YnhGWUxDUnBFSmR4bw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-02T20:36:56+00:00",
       "category": "News",
       "tags": [],
@@ -1681,31 +1823,11 @@
       "type": "News"
     },
     {
-      "title": "Semicarbazide in food: EFSA cannot rule out potential health concern",
-      "summary_de": "EFSA experts could not rule out a possible health concern from semicarbazide in food, particularly for infants and young children, due to uncertainties about its effects on DNA.&nbsp; Semicarbazide is a chemical compound that can occur naturally or form during the processing of food ingredients such as gelatine, collagen and milk proteins. It can also result from the use of …",
-      "source_name": "EFSA | News",
-      "source_url": "https://www.efsa.europa.eu/en/news/semicarbazide-food-efsa-cannot-rule-out-potential-health-concern",
-      "published_at": "2026-12-02T11:51:49+00:00",
-      "category": "Europa",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Kinder und Jugendliche: Bildgebung mit ionisierender Strahlung kann Hirntumorrisiko erhöhen - Aerzteblatt.de",
-      "summary_de": "Kinder und Jugendliche: Bildgebung mit ionisierender Strahlung kann Hirntumorrisiko erhöhen &nbsp;&nbsp; Aerzteblatt.de",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaDMwTTVuMEZZUE9oNVUwVXZMSm5WM1RrWUdLS3ZhVndmakNtNlNvZmtNcHloZ0JsUkJMc3h3T015UzE2WmJTQjJZbkhFa2tfUWl3U0lGWFRzMHdnb1k0NWpZb2tqaVdld0xkQTVVenByeWRlN1FHMWRHT3RaVk5JSUVUQi1JX2NBeUM5eEs4QUtDVjhRZjc1cEF6Z3FjRkJGb25NTlRLeFZoWWRzZEwtdXZBU3ZpZG8tXzViUDJCS3MyNmp5MkNXcl9SUGxJLU1heGd3bWM0d3FhQ0RLVjV3d3lNSm9RWFNseXduWnFIamk?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-02T11:25:53+00:00",
-      "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Dengue-Fieber: Zahl der Erkrankungen seit 1990 mehr als verzwölffacht - Gesundheit - SZ.de - SZ.de",
-      "summary_de": "Dengue-Fieber: Zahl der Erkrankungen seit 1990 mehr als verzwölffacht - Gesundheit - SZ.de &nbsp;&nbsp; SZ.de",
-      "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUTRuYkUyUVgtOXlBZ000cmNlRzdwYlFkb19NWjNKRW96TF9DU04wa0I1eVlGOU9jYkx1amdjSjBWTEc3RWtmMk9QQlRUOXNMLXlrUlJSdDNZVUMwbVJwWXRseE1UMUNxZWFHbloxMXZwNmdrVEdKSDBCa1p2aDJ5Zw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-02T10:42:00+00:00",
+      "title": "Ihre Krankenkasse: Für alle gut, für jeden anders | BARMER - BARMER",
+      "summary_de": "Ihre Krankenkasse: Für alle gut, für jeden anders | BARMER &nbsp;&nbsp; BARMER",
+      "source_name": "\"site:barmer.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5tcm9ENWpmNXJxelMxSTdMdnEwT2g2YjZFY3NFYTRORWZMWHRwT2dZYjFWTVFPNFBkOWc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-02T10:42:56+00:00",
       "category": "News",
       "tags": [],
       "type": "News"
@@ -1731,14 +1853,14 @@
       "type": "News"
     },
     {
-      "title": "People Pleasing erkennen und verstehen: Ursachen & Tipps - DAK-Gesundheit",
-      "summary_de": "People Pleasing erkennen und verstehen: Ursachen & Tipps &nbsp;&nbsp; DAK-Gesundheit",
-      "source_name": "\"site:dak.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMXdGcDA1MzY1TDRQR09hVEVrTmxCY3pSUmlxSGlFc3EzU2JsOXgzV3dhcGhSTXJmYnZpeHlCQVRJcThnRktKUDZ0aTRjRDBPV1VaMjAtY0hqZ2oxbFJ2T0RfSUVOWUtNdC0zWXdTQXlyeXNWRWRRVDlldVJrQ21hMUxmWEVBWXduQ01mQllCTFZrVFZRTnBWOUNR?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-01T15:59:38+00:00",
-      "category": "News",
+      "title": "Experiences and perceived impacts of care pathways for bereaved family members following sudden and unexpected child death in high‐income countries: a qualitative evidence synthesis",
+      "summary_de": "Experiences and perceived impacts of care pathways for bereaved family members following sudden and unexpected child death in high‐income countries: a qualitative evidence synthesis",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD016423/null",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "category": "Studie",
       "tags": [],
-      "type": "News"
+      "type": "Studie"
     },
     {
       "title": "Diagnostic Imaging articles: Update",
@@ -1761,6 +1883,16 @@
       "type": "News"
     },
     {
+      "title": "Assistenzarzt (m/w/d) für unsere Klinik für Diagnostische und Interventionelle Radiologie und MR-Tomographie - ärztestellen",
+      "summary_de": "Assistenzarzt (m/w/d) für unsere Klinik für Diagnostische und Interventionelle Radiologie und MR-Tomographie &nbsp;&nbsp; ärztestellen",
+      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOczVmYTExME0zcTlCMTZObmVTMXBoRWRQTW13cGpyeTUxNk1jRnlZNWxCZjdSaWVaV3p0N1E0RFJHN3RnYnFUc3lyZjdra015UlZOODhoNzFkczlRYWF3NmpfcGtHQ2pvU19CWkloYVNRbkpmLVN0MVZTcm5nRnpqTTlkUU1RUmF1dXJZTWRLcUNCLTdBblhNMTVjSlhYcGVTU0NGT0xjWk14M1ZKTUs0OVlNdzRNRnRDTVVIcUM2OXZ2YXpURGpYVUREdHVyLWxS?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "category": "Radiologie",
+      "tags": [],
+      "type": "News"
+    },
+    {
       "title": "Es geht um Gerechtigkeit und 20 Milliarden Euro",
       "summary_de": "Gegen die fortgesetzte Unterfinanzierung der gesundheitlichen Versorgung von Beziehern von Grundsicherung (ehemals Bürgergeld) hat der GKV-Spitzenverband heute erneut Klagen gegen die Bundesrepublik Deutschland eingereicht. Denn: Statt diese staatliche Sozialleistung voll aus dem Bundeshaushalt zu finanzieren, müssen die gesetzlichen Krankenkassen pro Jahr rund 10 Milliarden Euro aus Beitragsmitteln dafür aufbringen, da der Bund lediglich rund ein Drittel der tatsächlichen Kosten übernimmt.",
       "source_name": "GKV-SV Presseinformationen",
@@ -1774,22 +1906,22 @@
       "type": "News"
     },
     {
+      "title": "Ureteroscopic thulium versus holmium laser fragmentation for renal and ureteral stones in adults",
+      "summary_de": "Ureteroscopic thulium versus holmium laser fragmentation for renal and ureteral stones in adults",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD015675.pub2/null",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
       "title": "Diagnostic Imaging articles: Update",
       "summary_de": "",
       "source_name": "Diagnostic Imaging articles",
       "source_url": "https://www.diagnosticimaging.com/view/fda-chest-ct-ai-software-lung-nodule-coronary-artery-calcium-assessments",
       "published_at": "2026-11-30T23:31:00+00:00",
       "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Shamonda: EFSA and ECDC assess animal and public-health risks",
-      "summary_de": "Following the first known human infection with Shamonda virus (SHAV) in October 2026, EFSA and ECDC were asked to complete a rapid risk assessment of its impact on animal health and public health, and the likelihood of further spread, based on available information. Since the summer, SHAV has mainly infected cattle, sheep and goats, with sporadic detections in other species. …",
-      "source_name": "EFSA | News",
-      "source_url": "https://www.efsa.europa.eu/en/news/shamonda-efsa-and-ecdc-assess-animal-and-public-health-risks",
-      "published_at": "2026-11-30T14:57:56+00:00",
-      "category": "Europa",
       "tags": [],
       "type": "News"
     },
@@ -1912,6 +2044,36 @@
       "category": "News",
       "tags": [],
       "type": "News"
+    },
+    {
+      "title": "Stem cell therapy for multiple sclerosis",
+      "summary_de": "Stem cell therapy for multiple sclerosis",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD016421/null",
+      "published_at": "2026-11-27T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
+      "title": "Interventions for managing ADHD symptoms in women with ADHD",
+      "summary_de": "Interventions for managing ADHD symptoms in women with ADHD",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD016412/null",
+      "published_at": "2026-11-27T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
+      "title": "Hyperimmune immunoglobulin for people with COVID‐19",
+      "summary_de": "Hyperimmune immunoglobulin for people with COVID‐19",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD015167.pub3/null",
+      "published_at": "2026-11-27T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
     },
     {
       "title": "NHS App Management Information - October 2026",
@@ -2088,6 +2250,16 @@
       "type": "News"
     },
     {
+      "title": "Hyaluronic acid and other adherence compounds in embryo transfer media for assisted reproductive technologies",
+      "summary_de": "Hyaluronic acid and other adherence compounds in embryo transfer media for assisted reproductive technologies",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD007421.pub5/null",
+      "published_at": "2026-11-26T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
       "title": "Diagnostic Imaging articles: Update",
       "summary_de": "",
       "source_name": "Diagnostic Imaging articles",
@@ -2133,14 +2305,34 @@
       "type": "News"
     },
     {
-      "title": "Drei Jahresarbeitsentgeltgrenzen 2027: Versicherungspflicht und Bestandsschutz prüfen - Techniker Krankenkasse",
-      "summary_de": "Drei Jahresarbeitsentgeltgrenzen 2027: Versicherungspflicht und Bestandsschutz prüfen &nbsp;&nbsp; Techniker Krankenkasse",
-      "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnBhSGNmYUdLcmxqVi1ZYW9jbV9hWUhxV1hkZ2FuaEVLVEVDS1lqQUpnMG01VVNNRUYxaG1iU0ZZMUUteXFraHltWGdrWWdFbk0yTzV1MnlnbVNKNUJSdnhDSnhrRk9mb2VJaWRFcE9NOVYtTkpCQlIzZU53ckQyZVBzT3hfbzN5RHFBUktPaEJEdGxPQlBkbURtYkJHdVZ3U0JQamZlRXBfMEFHenh2Sm5NNXV0cEZhbzgwcnM4VFN6VnowUVFDZkFTYVpwdw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "category": "News",
+      "title": "Advance care planning for children with life‐limiting and life‐threatening conditions",
+      "summary_de": "Advance care planning for children with life‐limiting and life‐threatening conditions",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD016106.pub2/null",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "category": "Studie",
       "tags": [],
-      "type": "News"
+      "type": "Studie"
+    },
+    {
+      "title": "Mifepristone versus other interventions for the prevention of pregnancy in reproductive‐age women using emergency contraception",
+      "summary_de": "Mifepristone versus other interventions for the prevention of pregnancy in reproductive‐age women using emergency contraception",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD016275.pub2/null",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
+      "title": "The role of high‐dose chemotherapy with autologous stem cell transplantation in adults with mature T‐cell lymphomas",
+      "summary_de": "The role of high‐dose chemotherapy with autologous stem cell transplantation in adults with mature T‐cell lymphomas",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD014671.pub2/null",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
     },
     {
       "title": "Diagnostic Imaging articles: Update",
@@ -2193,14 +2385,24 @@
       "type": "News"
     },
     {
-      "title": "Diagnostic Imaging articles: Update",
-      "summary_de": "",
-      "source_name": "Diagnostic Imaging articles",
-      "source_url": "https://www.diagnosticimaging.com/view/pardon-the-interruption-radiologist",
-      "published_at": "2026-11-23T21:15:00+00:00",
-      "category": "Radiologie",
+      "title": "Hypoglossal nerve stimulation for obstructive sleep apnoea in adults",
+      "summary_de": "Hypoglossal nerve stimulation for obstructive sleep apnoea in adults",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD016417/null",
+      "published_at": "2026-11-24T00:00:00+00:00",
+      "category": "Studie",
       "tags": [],
-      "type": "News"
+      "type": "Studie"
+    },
+    {
+      "title": "Pathogen‐reduced platelets for the prevention of bleeding",
+      "summary_de": "Pathogen‐reduced platelets for the prevention of bleeding",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD009072.pub4/null",
+      "published_at": "2026-11-23T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
     },
     {
       "title": "Reform der Notfallversorgung: „Politik beweist Handlungsfähigkeit”",
@@ -2221,6 +2423,36 @@
       "category": "Versorgung",
       "tags": [],
       "type": "News"
+    },
+    {
+      "title": "Surgical interventions for adults with low back pain with or without spine‐related leg pain or degenerative lumbar spinal abnormalities: an overview of systematic reviews of randomised controlled trials",
+      "summary_de": "Surgical interventions for adults with low back pain with or without spine‐related leg pain or degenerative lumbar spinal abnormalities: an overview of systematic reviews of randomised controlled trials",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD014692/null",
+      "published_at": "2026-11-20T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
+      "title": "TTR‐stabilising medicines for the treatment of transthyretin amyloid cardiomyopathy",
+      "summary_de": "TTR‐stabilising medicines for the treatment of transthyretin amyloid cardiomyopathy",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD016420/null",
+      "published_at": "2026-11-20T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
+    },
+    {
+      "title": "Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer",
+      "summary_de": "Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD014684.pub2/null",
+      "published_at": "2026-11-20T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
     },
     {
       "title": "Physical Health Checks for People with Severe Mental Illness, Q2 2026-27",
@@ -2263,14 +2495,24 @@
       "type": "News"
     },
     {
-      "title": "Episode 45 – A bug’s life: How pesticides affect wildlife",
-      "summary_de": "Bees, fireflies and other creatures are under pressure. In this episode, we look at how pesticides affect wildlife, from pollinators and soil organisms to birds and aquatic life.",
-      "source_name": "EFSA | News",
-      "source_url": "https://www.efsa.europa.eu/en/podcast/episode-45-bugs-life-how-pesticides-affect-wildlife",
-      "published_at": "2026-11-18T11:01:30+00:00",
-      "category": "Europa",
+      "title": "World Health Organization non‐laboratory‐based 10‐year cardiovascular disease risk prediction model in adults without established disease",
+      "summary_de": "World Health Organization non‐laboratory‐based 10‐year cardiovascular disease risk prediction model in adults without established disease",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD016405/null",
+      "published_at": "2026-11-19T00:00:00+00:00",
+      "category": "Studie",
       "tags": [],
-      "type": "News"
+      "type": "Studie"
+    },
+    {
+      "title": "Interventions for managing immature permanent teeth with necrotic pulps",
+      "summary_de": "Interventions for managing immature permanent teeth with necrotic pulps",
+      "source_name": "Cochrane Library RSS feed.",
+      "source_url": "https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD012709.pub2/null",
+      "published_at": "2026-11-19T00:00:00+00:00",
+      "category": "Studie",
+      "tags": [],
+      "type": "Studie"
     },
     {
       "title": "Gesundheitspolitik: USA verlieren Status als masernfreies Land - DIE ZEIT",
@@ -2355,12 +2597,12 @@
       "type": "News"
     },
     {
-      "title": "African swine fever: new insights from tracking wild boar movements",
-      "summary_de": "“Knowing how wild boar move can help countries target ASF surveillance more effectively. By bringing together high-precision tracking data from several European countries, we now have a clearer picture of their behaviour and the factors that may influence the spread of the disease,” said Frank Verdonck, Head of EFSA’s Biological Hazards and Animal Health and Welfare (BIOHAW) Unit. How do …",
-      "source_name": "EFSA | News",
-      "source_url": "https://www.efsa.europa.eu/en/news/african-swine-fever-new-insights-tracking-wild-boar-movements",
-      "published_at": "2026-11-16T09:59:23+00:00",
-      "category": "Europa",
+      "title": "Alle Pflegeanträge auf einen Blick - DAK-Gesundheit",
+      "summary_de": "Alle Pflegeanträge auf einen Blick &nbsp;&nbsp; DAK-Gesundheit",
+      "source_name": "\"site:dak.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTzNObjBid3RqMEZzQnE1RzNNSDdhVXgtd21nX3d4TVNtWG5mVUd1QjRtVkdrOV9ZcFVVMHB4dWJDM0FSaUxCSFNIZXFDenhMUFZHVjl6TThfaFp3T25kZXFQTmhtSWkyN0l3RVdhZk1EQmFGR3NyNHdsVTBwTC1keWs3X1lPX3RRT1E?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-11-16T14:48:29+00:00",
+      "category": "News",
       "tags": [],
       "type": "News"
     },
@@ -2540,16 +2782,6 @@
       "type": "News"
     },
     {
-      "title": "Alternaria toxins in food and feed: EFSA updates its risk assessment",
-      "summary_de": "Five toxins can damage DNA EFSA concluded that five of the eight Alternaria toxins assessed are genotoxic, meaning that they can damage DNA, the genetic material of cells: alternariol (AOH), alternariol monomethyl ether (AME), altertoxin I (ATX-I), altertoxin II (ATX-II), and stemphyltoxin III (STTX-III). Tenuazonic acid Tenuazonic acid (TeA) was the Alternaria toxin found most frequently in food, particularly in …",
-      "source_name": "EFSA | News",
-      "source_url": "https://www.efsa.europa.eu/en/news/alternaria-toxins-food-and-feed-efsa-updates-its-risk-assessment",
-      "published_at": "2026-11-11T09:58:17+00:00",
-      "category": "Europa",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Personal Health Budgets: Quarter 2 2026-27",
       "summary_de": "This publication provides Management Information (MI) for Integrated Care Boards (ICB) in England who submitted data on Personal Health Budgets (PHB) for Quarter 2 2026-27 (July - September 2026).",
       "source_name": "Publication Feed",
@@ -2569,16 +2801,6 @@
       "tags": [
         "Wirtschaft"
       ],
-      "type": "News"
-    },
-    {
-      "title": "Gesundheit: So könnten Krankenkassen rund 21 Milliarden Euro sparen - Handelsblatt",
-      "summary_de": "Gesundheit: So könnten Krankenkassen rund 21 Milliarden Euro sparen &nbsp;&nbsp; Handelsblatt",
-      "source_name": "\"site:handelsblatt.com gesundheitswirtschaft\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGgyakE3OEROZTBUREJVTDdxS3Jya25zS3NndEZXVThEcVlsVF91YzEySE5pTlNYNDZxSzM3MHY2NDRiaGNIZUJuX2FLRnVtUWNOV3JTbW82cWxzWm5UQWk2M2tTemwzdFN1UzJYQTZWd1ozUFl2WG9KNDNYWHZpS00zczg4UG5zYVc0OVkxejZJMmE2QVN4MC1aeGViOVNfcHNrMHo2anhIVzlYdkZWaUxNTGROYy1tUUpjejdreS1QQ1E0YzNtd0xsWQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-11-09T08:00:00+00:00",
-      "category": "News",
-      "tags": [],
       "type": "News"
     },
     {
@@ -2749,18 +2971,6 @@
       "published_at": "2026-10-29T07:00:00+00:00",
       "category": "Radiologie",
       "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Daten zu Krebsbehandlungen können noch nicht umfangreich genutzt werden",
-      "summary_de": "Klinische Krebsregister sollen dazu beitragen, Tumorbehandlungen langfristig zu verbessern und der Forschung helfen, neue Therapien zu entwickeln. Voraussetzung ist, dass Praxen und Krankenhäuser möglichst lückenlos Daten ihrer Patientinnen und Patienten übermitteln. Hierbei gibt es deutlichen Verbesserungsbedarf, wie nun eine Evaluation des IGES-Instituts zeigt.",
-      "source_name": "GKV-SV Presseinformationen",
-      "source_url": "https://www.gkv-spitzenverband.de/presse/2026/news-id-1857.html",
-      "published_at": "2026-10-28T09:00:16+00:00",
-      "category": "Gesundheitspolitik",
-      "tags": [
-        "Wirtschaft"
-      ],
       "type": "News"
     }
   ],
