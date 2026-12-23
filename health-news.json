@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T18:35:36.733909+00:00",
+  "generated_at": "2026-12-23T00:55:23.916828+00:00",
   "window_days": 42,
-  "count": 334,
+  "count": 328,
   "items": [
     {
       "title": "Exceptional Use Authorisation",
@@ -41,6 +41,18 @@
       "published_at": "2026-12-22T16:59:28+00:00",
       "category": "Europa",
       "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Kosten für Pflege: Kommunen müssen weiter einspringen - tagesschau.de",
+      "summary_de": "Kosten für Pflege: Kommunen müssen weiter einspringen &nbsp;&nbsp; tagesschau.de",
+      "source_name": "\"site:tagesschau.de gesundheit\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjlZRS1IYnZxbzRBTzJtdkNXS3I0bTlieEJhaWlJVUFORDlTanVocklOMWVjcGlQSmhYQzQ2QzJqRkpCWjNIbi1ROHdvanlGWlRmc0VIcmxmWUNvODBXN0doaXl6UnRnQm1PUjZtWjI4VDQ2NDIwZi1BaEZaNzk5LWtWeUQ1WFFNX0hBMmVNd3Jndk1sbWdUdDhJYw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-22T16:57:32+00:00",
+      "category": "Versorgung",
+      "tags": [
+        "Wirtschaft"
+      ],
       "type": "News"
     },
     {
@@ -276,11 +288,11 @@
       "type": "News"
     },
     {
-      "title": "Arzt / Facharzt Radiologie Stellenangebote in Dachau - ärztestellen",
-      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Dachau &nbsp;&nbsp; ärztestellen",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0hkd2xYM3dSV0lnbXdDX0N3LXpZa2JnWld1Q0hyWlI4T1NudWQ3aEZkVVhxclY5czJjaHlNZldyM3dJWmxfSHJ6UlZTZlFsSXljV0lWUzdJUVl6TTJpNmRCekhWYW9nOTJtVXpRRmtEdm8zcEpad3RIRko2ajFuamdXTTk4bVJO?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-22T04:29:36+00:00",
+      "title": "Radiologie und COVID-19: Ein Lungen-CT nicht ohne rechtfertigende Indikation - Deutsches Ärzteblatt",
+      "summary_de": "Radiologie und COVID-19: Ein Lungen-CT nicht ohne rechtfertigende Indikation &nbsp;&nbsp; Deutsches Ärzteblatt",
+      "source_name": "\"radiologie\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOYThWR3RKUnR3aVVNOHd0NTFfcHNlaE9EcVpNNXdla0liOEdPS2duaGZyRkd4ZDNieEhYdmYwVmZ6Z3lnYmtzcFgwVm05Uzd1QXlMRko1LTRXQlpRZEpZemNHUzAwbzNGWVFYN1hXZThiQXBjQmZrTzdNendlcFBSQndxWlpNQk5KZmlmUWVUaHluTU9IUUxYSVVQTUtuWVJiREgweE12eDJET0lEWHdMSWc5aHJudHFpbjJoNjRuZDNHd1BVZFU5MUlUMm1MV0J3eEUyRTdYV0FCTU4zZEdvbVZTNm9odHBFRmhEb05lRjlTZmZ3RFVOUHpobnRSaDBhX3RreFM2SlZNVjBYTUE?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-22T05:08:05+00:00",
       "category": "Radiologie",
       "tags": [],
       "type": "News"
@@ -302,6 +314,16 @@
       "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNY3haWXN0OUZqUHdXZmFjSk1BU01zVkExc0hpclFWYVlUQzFGNS1FVHhSc1VLZ1VUQWJaZmVVYmlZeDdCZWwxUWlkd3Fpb3BidzV2LUdCR2t4S0xwbVhNdElMS0doaXowYlFVWVV2eGN2c0YxTGxGYXM3QWhjUWlqSW03bHd3Z3JHdHJwcjFrZnZ0d3JlOE9OTWRpTXhPMWY5R3d1UVoyNjNNUC1MbGZzVnlTMUtDaDB4WHkwYVc0a1gzd3ZtMHRlOThlOHNYaG42Y2NsM1Zfb2V0TXhzMUpSU2YyTl9Mcjg2ZUJrQm5nYjE4VnNLdVE?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-22T02:30:09+00:00",
       "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Arzt / Facharzt Radiologie Stellenangebote in Leipzig - ärztestellen",
+      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Leipzig &nbsp;&nbsp; ärztestellen",
+      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaFVNRTZmRDg2M0NJM0NDTTNjdFF1d3JpRjFTaWF6a2psNEtBTXY2el9STmtnNWtGNk1GSU5YQVVMdDNtT2xUZ3JMSG8tdkd6bVByZEZfT2w5WUFhNHE5cHhZeVJBZDVuRWZ5WjBwQ2NycW95NUlIUXVZcm1GS2JMRVp4YUxJR0tVc3c?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-21T22:30:40+00:00",
+      "category": "Radiologie",
       "tags": [],
       "type": "News"
     },
@@ -342,16 +364,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTjlndUdJZWVabERQY3BETi10Ymd1bHNJSXdtRDQ5ZFZwa3RUa0hkT1JhendEdDNvcTVqR3lYUFJpOEtxSnBCbU5wNVNETkJ1WGpGWko1UWRkcEtUc001Q1FYOFVNZ19TR0hTSzJVN1JRWFNEODJWeHphaTBPUUZHYVItcVhjZFNWSHpLbXh2TXFVdENsaE10OVptQlFNbW81WE9lT0NnMlprcVYxMVdrTnBQOEhYNnY2bmJrQ0lWWEN0RnRHNWo0eGhDTFRVdDA2b1NGLVYyazVuSGhfTFA3bzJJbjg0NmE2?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-21T16:49:42+00:00",
       "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Arzt / Facharzt Radiologie Stellenangebote in Kiel (2) - ärztestellen",
-      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Kiel (2) &nbsp;&nbsp; ärztestellen",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOERpYjBxejRLYkQ1eXJmeFhSTXhIMk43TlRlUl9hR2llSHRFdDlpc0dkbHJNNEpPQ195bU42RXlPMmtmN2lPSWRKOXhybGkydUpncER4VWNaMzRJYnJpcl93LVV6QnhEMWE2alN2dmlYVUpDVkZCaXZiVVk2OTljLTdoNA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-21T16:28:46+00:00",
-      "category": "Radiologie",
       "tags": [],
       "type": "News"
     },
@@ -631,7 +643,7 @@
       "title": "ASTHMA- - DAK-Gesundheit",
       "summary_de": "ASTHMA- &nbsp;&nbsp; DAK-Gesundheit",
       "source_name": "\"site:dak.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUlItcDZZVmdZcXRNOHl1NEJ3a3lRV1VHXzNYdTFiQkw4Q1JBODJiYktEYTgwdDBLUVV6cDBqWThHV2RFS1F4V1NaUTRGc1d0cE5RUE5WcEsxbXhOa0hHZW5ZV19nNXV0U3hVcjhyQW5ldEdvVUZfUi1wWG9wdXYwemxvTDJqYXpWaGstcXZlUlo4bEhGWkZUNGR2eU1mR3l0NnFGR0lmS2lIQmdQSzJORA?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUlItcDZZVmdZcXRNOHl1NEJ3a3lRV1VHXzNYdTFiQkw4Q1JBODJiYktEYTgwdDBLUVV6cDBqWThHV2RFS1F4V1NaUTRGc1d0cE5RUE5WcEsxbXhOa0hHZW5ZV19nNXV0U3hVcjhyQW5ldEdvVUZfUi1wWG9wdXYwemxvTDJqYXpWaGstcXZlUlo4bEhGWkZUNGR2eU1mR3l0NnFGR0lmS2lIQmdQSzJORA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-21T08:34:54+00:00",
       "category": "News",
       "tags": [],
@@ -648,41 +660,11 @@
       "type": "News"
     },
     {
-      "title": "Arzt / Facharzt Radiologie Stellenangebote in Sachsen-Anhalt - ärztestellen",
-      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Sachsen-Anhalt &nbsp;&nbsp; ärztestellen",
+      "title": "Arzt / Facharzt Radiologie Stellenangebote in Trentino-Südtirol - ärztestellen",
+      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Trentino-Südtirol &nbsp;&nbsp; ärztestellen",
       "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0tIaW5KWnp1RFduMkotVFBTeXVqbjRUSjV6SFdyU3RES3Y2NUY2TTRhTkc0NmRpcXNqbWZ6WTdJUmtRWmVJdzAxX2FRUm1keWl5TXNhM3pvMGRuZHd6NVBVNkd4RTBySGFqVWt0Yy1zTUFSZF8ybm5MOGxERnZmeDFMV3J6UDFUdjdQUlc0Y01Xa1doTzZtSjhfVXlqV3ZxTUpGM0U3Q2w?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-21T04:24:06+00:00",
-      "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Arzt / Facharzt Radiologie Stellenangebote in Erlangen - ärztestellen",
-      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Erlangen &nbsp;&nbsp; ärztestellen",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMiywZBVV95cUxNZzRQVmxwNVhDNF8xSkxZMnRqaUFJZ1ZETExTc1A4eDFUS1JrVHFZekpOVDFZRnlydy1TRk04Y2pXb3NlVUZkc3k3aHJXZmRLOXdvR3hRRFlWU0N1bjhqQkdDcVR5Y2RFdFViREtMcGVTOXZhYnJjVzVMRi1MR2xuWkFrdU1TMHl0ZDRfYUFid0s4TlJocGpiejZaWU0wSko4QnlGZjVValc2Q2lYdmlITHUxbDVjdm95cEhxaVRiYnRwbFVrZjVZa0xBakJfV1czN2dXakRWeHlIVDdvZnRRNjRzY2xia3dhNVBkcUt6RnZqUXRhUWNMb0daanhUakpHVFdBdngxcUJfQUpIcXVCV1AtUlV6emthbV9hVzVhMkRxaUFSOWRGM1pnQlRib3VaYmEwSHRfN2tDQUFHeERXdnZPV0pxdEJVVW5Md3oyZVJ5T09fYXRSUmpnMzBmZ1RJRjJrWFc4Z3o1MzdMWkpTNFJ2djdHMkRhb21meUFQRG5xVFJXQ19xQ0xRVElBcVFjVmhlOG91TzhQZm5vQkxQbjVJU0pYbFZtZ0l2cmFMSEl3MHVpOE5xdDl2WHNoZGtoZGNrSnhpRmZ0dlBBOFlHQTBrRmZTRWwwX00tbmxhMnNvdG55MnBRRlNhQVdsQm0xVGQzdk84YjgtdVVzckZBdlo2MEVOa3ZKNHhST0NMSlhHTGwxMjI1ZmZ3WDRzbG05SXVpWWdRSE9ZVGoySkFIbmpBOFRCZzMtMzkzUG1SdXVSeEY2VnhKUUxqRWtsdzJ1OEhKS01CcTNrY0pNTVh6MkNuWEZ6SGNOQnV2M2t3Q2owRms3Q3ZqbTd0UEpHYUNqTHBxVU0tRjR1SG9JUHpBMlAyN19kTUJjeGpOVzRHVTRHM0hQR3hhMndUbmItR0hCS1V6OFU4X1NRUjFibWNNdDY1RGJXZzhfOU9rdld0eFUzdHVDNmxmV08zaHZHSmc5VzlhMXZUWmRlYzIzN2VmYTAwSVJMRTMtYmJZajZ1aGJ4RDVyTHNjT1NvcHcyeERwQXI1V1BaSHRCRzRwcXFKMUFjU25LcGRRUUJIUDU2dUZlVWxCUWxWYVFWcVNiQ3BRazRicEZIMzNYclE?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-21T03:48:04+00:00",
-      "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Arzt / Facharzt Radiologie Stellenangebote in Celle - ärztestellen",
-      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Celle &nbsp;&nbsp; ärztestellen",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMmtLWUNkcGJ0MVowNWFnOU51WDJPeWc0b2V3cW50anBLRGFaUUlZbW1fZDVJbnNvNkxSdEFTM0x2VUdRNFFnZHgtZnF1UDFScWpPVzIxNmh5R1c4YUpwT093Umg1SWZhVlFZOEpnbTN5UzYtTXE2ZVE2NHZ6QmpQemlIT19hRGlwOVBfNXJ4WnV2alFyOEpoaG81ajliVE1XS2c?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-21T03:41:26+00:00",
-      "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Arzt / Facharzt Radiologie Stellenangebote in Lübeck - ärztestellen",
-      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Lübeck &nbsp;&nbsp; ärztestellen",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMizAZBVV95cUxOSkdaa3dDcUc3a0RZMy1NYmFVMUwta3pSSVl1eWdSbFlpTTRXa2lZRmY0UGZfa05sR3lGaEdMY2d2UEwxLTdJUHlVMDFiOW9qdW90TWZqZE5ONEFlSnZNMlhRTVgwTDdfRXk2X1k1cXcxb2FsR0xKb0VHMWllTDMxOExkSWlsS0tHdkZ3WmQtaFdiTFBXWElUQVpzWEtOTS1sNVpLaXVSYTVCRWdyQ3QyMnRfWlBGRXNSY2ZDdC10d3JBLTRkdzhDdmNnRzZ5WXJtVjZNcnB1N01FcVByakl6Si1HRVBIMXhNWW85Yjd1c3NJeXhNZTdueE5raWFrdmlFdC0yX3FYenNicEFRNGVKcUpGemxGbk04YW1HU3psUVdBNDBIQkoyaGJHc2djMWxRcDBPNERZeFdjWTlmOWZ5VjZORjNxTVYzUzVZY2h4dElkT1RmWmxtQ2d6emZtTE51c29RYXZIcjdEdWpGdU1PNnhXY0YwSmRldDNMVTZjaG5VME9SV3JyTGU0djFkYm9nSXJzYlNsZFVPOXlwNkZLdndyRHprUlBKVmZmNUV4cndnRUpPZm1XNU5tR2xGcU9yMlBhU0VUYlA0RzM1QjZwUjNHTTlnVTdBTGRGT3B5UGUxRmNWMUsyTVRzbjg4R2t1dm56Y3NuV1Z2ZjA5dGY3MnhRTWV2UXlfbkpVV0RFZjVpS25DWHZTd24zNUpqQUxUcXc5VER1MnJYUlhCdXY1bV8wQUV6STNSYzVuRVY2THNPdVQ5VHVqeEJwTEFMY2R5R2tBZExqd0VEd0JTY242UVY3RnVUQ00xenBfYVEzT2VLREg0QmtIb3VkdnVfS0RBVGNVakU3Qk11U3V0STBJLWVRc2FaeFF5NEtzZ1VCMXhObmFEazIyUll2TkpxS3VIeVBqMGpwVE4yX2FSOExrNVpFZlBvWlU3OEhPLWFRemt3Z2xJYmNERTRaZ2Q1cVhtdEtRMGpGSXVMZHpGck43eFpBOGc1QS1LYnZPaTlxMmdoU1pJcFllb3JZLUVMVDNkcVhVNWJIOXVLd0JMd1oyMGN2Nm1kMG1pRkpSMmo4aEZSMXFZa2NCcGhDNWtiYnJzSEF0ZWFWT3pqVnE4?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-21T03:20:41+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2tOV3QtakVSTzhxUVJkYktJY2hUQmc4am5ySDhnYU13Q0lwS2xiMWVWenZCUFN2a1hYeFljMXpXUDk2aFp6VU1kdVhHM18yeE5TZ01WRUtvcG85T1BvTzFFRjZyclpTNFVwUk80ZkJpdjZUdTRpWlgyUE5jM1UtTWdidll1NUFlcE9ySEtQZmNkQVg2Y1d0amN0UjZkcG9PZWdzdDVoRVRULTFGUHI0WjdOQQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-21T06:17:59+00:00",
       "category": "Radiologie",
       "tags": [],
       "type": "News"
@@ -691,7 +673,7 @@
       "title": "Radiologie Klinik Stellenangebote in Celle - ärztestellen",
       "summary_de": "Radiologie Klinik Stellenangebote in Celle &nbsp;&nbsp; ärztestellen",
       "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EUUd2SzlMUDhOU1NBb2pvWEc2YmRqblAxN1RuYndZUzlINUk2cFQ2cEhRRzVjTVNlNW9NYVB2M1liV1hUdER5MDJyQ1VNd3BlWkZySFF2Sk1RU211TmxaWWNIUmQ2eWQyZTdIVlMzWFVNRW1MaVVmWU05TmMxQQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EUUd2SzlMUDhOU1NBb2pvWEc2YmRqblAxN1RuYndZUzlINUk2cFQ2cEhRRzVjTVNlNW9NYVB2M1liV1hUdER5MDJyQ1VNd3BlWkZySFF2Sk1RU211TmxaWWNIUmQ2eWQyZTdIVlMzWFVNRW1MaVVmWU05TmMxQQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-21T01:58:22+00:00",
       "category": "Radiologie",
       "tags": [],
@@ -721,7 +703,7 @@
       "title": "Digitale Krankenfahrten in Hamburg | Die Techniker - Presse & Politik - Techniker Krankenkasse",
       "summary_de": "Digitale Krankenfahrten in Hamburg | Die Techniker - Presse & Politik &nbsp;&nbsp; Techniker Krankenkasse",
       "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY0dRT3VwaGlTTmtJUTh3X2U5c2JQZWVvckh4alRpT1REcXg1Tlo5eGNpUDhoZXJPWVcyeVBraGtVQk1EMmNqLWxDaEFiS05TTVBfSkhoVzlJTzEwREdvTEJFSnpDYXZSYWFPTW5mRXhHSXAtc0dvRThmVGtLVjE5TnQzX3JUcWU1cDQwUGkxUFBsTkdpdXZBY3hodGVtb1F1SjdoY0tDeEdkRzJuNXBPckZfdw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY0dRT3VwaGlTTmtJUTh3X2U5c2JQZWVvckh4alRpT1REcXg1Tlo5eGNpUDhoZXJPWVcyeVBraGtVQk1EMmNqLWxDaEFiS05TTVBfSkhoVzlJTzEwREdvTEJFSnpDYXZSYWFPTW5mRXhHSXAtc0dvRThmVGtLVjE5TnQzX3JUcWU1cDQwUGkxUFBsTkdpdXZBY3hodGVtb1F1SjdoY0tDeEdkRzJuNXBPckZfdw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-20T23:00:00+00:00",
       "category": "News",
       "tags": [],
@@ -743,26 +725,6 @@
       "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdXE2endOUzdPeWdwbFVodEtxOXZnUnhhdUtFTFc4ay1TYVItQi1VMkxKaE9fZ0VmNlNFWXhDQmgta1R4cWh0MFdIS1VwREF2OERVbmVlVjJLdlViR0s5eE5vYnJOUGJUeXVvRUM3VEFUTTZFdUlWUFJiQ2s0UWRjSXZObkc0RDkxNUw1cjMzcFh3dGM1UExjWDdxNVQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-20T21:26:56+00:00",
-      "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Arzt / Facharzt Radiologie Stellenangebote in Eisenhüttenstadt - ärztestellen",
-      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Eisenhüttenstadt &nbsp;&nbsp; ärztestellen",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY0lCbnl0eVhhNXlLNWhBQVg3S1BJTVJmbkJLR3F5UUd0WW81WmE1d2UyellLUDNlYTV3R3UySFBQZjAyS2QxemY3enJfUHIyZnlMNDFxdjV5QlVIa1dOU2NJV1pqR3MyUGNUQUNhVFBUOXNON181X243MjZ3ckgxWVU2QjdnVUR0NF9RaUpEVnFqckNabzdnbGZ4SnJEMU1ZUFVDMXMyQ1dkUGRwMTdWTmtVTFh1Qmhrb01KczVYRzB5UlpZVVR0RXlpeWY2QXc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-20T21:26:20+00:00",
-      "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Arzt / Facharzt Radiologie Stellenangebote in Hennigsdorf - ärztestellen",
-      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Hennigsdorf &nbsp;&nbsp; ärztestellen",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMizwZBVV95cUxPbFNMTWVWck00NWZLTGFJOGlsXzQ2MEtBcXpxQl90cXhWZk9yejNYQ2hPVWlOc2dScDFiWXhBX000UjdDN0p5eDV1TUFneHB0aVVZenJJS3A5aFZISFh2V0N5cnNFQkN6Uk5lUklrdXc3WFZsVTV3Mllwc25JR2VIN3NqblphOXB5bWVKMEtaZlI3bkRiQkJIai03ZHhXXzJva0N6NWtFYzhVSGVwUlh4OWxxbWRFYTVLb2dONl9RRVhyQlBieEd3NWdzY203TXFyTE40SmZMZFdaczR4N2ptMWR4M0Z4NTlNSy11M3ZxS3VnbzBVWUpDUUFvUVdlaU84WVNMWV92WjhBZU9lNjJMaGNTcGp2YmhsaTQyejgxY2pOMmVWLXVEc3VHcWRHTzhOc1FyYndXS3ZHNnZ1NTJPWWRzcV91WmtLTVozMTNDRTJlN2VoQzZiM25ObjVCbjVSZ1lURGlhX0M2Q0VoOWFFY3U4dGxXZkk5ZlB2b0Iwd2p2UlFXbkVUeFZmOFZ6WUNlSXA0dlZpeU5ESWRsZUs5TjZJTTAwTEZnNW5rQ3A4Z0lYaU80NzhHM0FaZHVVT01sLTVzWFJPZlh5cGVjeS1qWDJZOG1sRHN0Y1RnVEFkdFFobXM0d3lXV1dKcXpBR0c0aFJ3NlZXLW1pQllaRlFCRGJoTFZUV2hDTGpXZ21GOFhiNW05d1F2WFJCS1hKeDdEWk5zNzBkenlocUV6UHhwLUJoRWdYQWVHc1VmU21VSTNkUlNjdExiRHdkQlg0dk5famZRRXc1ZGpOaGdzbnZ4STFKTUpURDNlMUhMbGYwU0V3aGYwS3RyMTZxOGY4Z282YkQ5TnVQSEhZM01WOWExVjhaalh0OUZneEN0aDd5aGU2bVBMRFdqTGdLZ3dSSHZJZE9iTHZTTFY0N3I5c3pzZ3BpalBTa19jdmVQS1NUZ3Y0TUp4eXM4MXVCbHZCdWs1NGIzNjRLRk5ZRm84c1FNTGhzWmM2aG0tMHhVaVNQNHhhUVdTTEpDVFZVQW8tbE0wNkVfeXpyTmxOUTJUR0RENzZvQkdFMlJCWFctcmhMVTRuOHJRMHIwT0xESTFjYzlOOEtHLXNoVnhMSk5ySnJJ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-20T21:25:40+00:00",
       "category": "Radiologie",
       "tags": [],
       "type": "News"
@@ -793,36 +755,6 @@
       "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmFnVVlVMjBRWVRna0JuWk9xTzhqZWFwdEVHc0dTaklyVTcxY0Y5dFZTenFDamVJV3c4WF9GM0tmOGY5UkdLNHRfRm93bHNWTXJiR0NnNm5LWlRrRk9hSDVBT1BNMzhrVFJoNktkREozRV9BZHJkdWxfYzdDM2NiOU53X2t4U3VEbXpZaFJWNkZDdGdINEt4UFJZb0lrOXc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-20T19:36:13+00:00",
-      "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Arzt / Facharzt Radiologie Stellenangebote in Freiburg im Breisgau - ärztestellen",
-      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Freiburg im Breisgau &nbsp;&nbsp; ärztestellen",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbzFla1NDSWtDazROZDFyOUZmaVFCUW9zeGJHZDBFU2EtMXI5S2pyald5NjBzMEd3YWwxbTlwb1gxVlNBYVlsUUtYRGlaVDV6NkJrLTV4NldyTEJTY09SSzV3bDhfYWoteDFIc2RIN19ZVU15X1BnYTMxbUZVOUZGV0txNnl2ZE03ZlJMXzFvZmZuZEt5Nm5oUVNRelA3R25pOTV1QU14Ql9mWU1mSnp5bWJlSQ?oc=5",
-      "published_at": "2026-12-20T19:22:59+00:00",
-      "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Todesfall in Oberbayern: Skifahrer wird bewusstlos gefunden und stirbt in Klinik - DIE ZEIT",
-      "summary_de": "Todesfall in Oberbayern: Skifahrer wird bewusstlos gefunden und stirbt in Klinik &nbsp;&nbsp; DIE ZEIT",
-      "source_name": "\"site:zeit.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSzJHV2hVZEZFOVQ0VEtFNGdpNWdsaUJtQjlrSWN5LTN1bDgweXlCRU9jQ2NlaUJQZV9QcFBRcC1rNkN6NlJ6d3IydVV1YWFPMHlzME9uQndwTEpxR05DWWFhVDFiUE5NV0dEM2VXbUlpOFVTSk5vWDFjY1hGRU5qdGoyY3JRS1pDWXVkZEd2SnRUUU85Qnc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-20T15:24:44+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Arzt / Facharzt Radiologie Stellenangebote in Gießen - ärztestellen",
-      "summary_de": "Arzt / Facharzt Radiologie Stellenangebote in Gießen &nbsp;&nbsp; ärztestellen",
-      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMizAZBVV95cUxQbDJnWFBzeW1mLVk1NTJ0SnRzY2FXeEthVEp6OURkUG94dlNlVXZwV2M5TGNDbmhyd0ZERWRiRzRQVWdYV29pUGEtSkVVVzJSZlJrN2VsdV80d2xrajIzbGZMa2FjMHdqTl9yaDBrakZXV3RpakhNaTJaX2psNWFlX19pc2tmZW01ZnRva1VpYjdFSk9hazdFYXAzdkJ0enpCSXEyMVo2eGoxN2w0QzVGeXAtV05YZXlLY3Q4a29mN1J3TlB3blMxVHV5bUxTOFlGQ1NCLWVsTDZ6OHZUTzk4aFJIY01SaHFGLXRveFY3c0xVRk1lMGl3bjNoamlnQ0RzUTJqQW0zSDJrc1BLZVVaeU8xXzdQMnJrdHZINzhaU3RfSzNic1Boci1xeEhhclJUcWgyQ09QbF9NclpVWUs3WmZtQm9XTUxrNlZLYnRLaFdtbG9kVE9Ta09BOUFpb21WWDhHcWZaMmpRV0toT0p1bDZ0Vnhqbl9SQjhZcVFFNnpIOU1VcUJIOFJQbXJZV01fd1JrRUhjWWVwY1ZveHRxU241eUlaWUZRbk1FVnFUSFNSSmZYaGVYYlplcnRCckR1RjJBS1VGMnhNcjFhYkdSRU9MT3BpS0lHN083NUNpWWV0RllINVJtRFNOYmZmaXd6bk5tVUJRd2E5UG9Ea1h0LUtMQWhMRExnZFg3Y0xmdEVzSW5ORnJnSWpNYXo0T3U5bUJyeElfS1g5cl80RWtKdTJ4YjRCbW05MjlDaU9Ob3Jaak5LdmdVRDRURUJ2bDZDMko1YnQ5Umo0dm9QczZTZmVKZVFDclhVOF85QldHanRRdEVVUDBrOFNWcGc4RExCRU1acUpzSVVtRlQ5cHVsekFDcnlQR1dHNldPVWUxbmxBQUZtVF9jQ0tqTHFYRURQU3BqbkoyT0x6a1VWVTBCT0tuclpNMTJpWWZtdmNLbEJXT3pRdDJUQzJDZDIzNHlUdHdlUVpFNVVoNWtIenM2Ql85ZFZHUlFTYmVRRUlzV2pQVEVMV0RrWXhBUjF0dFZIZHBLT0RzWlhFT2ttMVZJaFdlUUhjMUl4cExkdTVFSmJmenFROW4wblNoc0I1Z0p0WjUyZjB0alp5eDEy?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-20T14:02:26+00:00",
       "category": "Radiologie",
       "tags": [],
       "type": "News"
@@ -1043,7 +975,7 @@
       "title": "TK und HEK streben Fusion an | Die Techniker - Presse & Politik - Techniker Krankenkasse",
       "summary_de": "TK und HEK streben Fusion an | Die Techniker - Presse & Politik &nbsp;&nbsp; Techniker Krankenkasse",
       "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTUMxeU1zWEczaEhxdjNJYng5eGhqZ2RDVXpVLVBBanl3b212TzJ4RlJiNHVweGE1dDMtNWFnbERtOGxxMXdmeXI1T3p1TmhsQnU5aDB1SGZ3WU52TEc4RTRPSXY3OWFzUzd5YndMcEk0NG1jcHdQNWJsNGlUUndCRDdXSzh1Z0lxTExuVGY5Yw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTUMxeU1zWEczaEhxdjNJYng5eGhqZ2RDVXpVLVBBanl3b212TzJ4RlJiNHVweGE1dDMtNWFnbERtOGxxMXdmeXI1T3p1TmhsQnU5aDB1SGZ3WU52TEc4RTRPSXY3OWFzUzd5YndMcEk0NG1jcHdQNWJsNGlUUndCRDdXSzh1Z0lxTExuVGY5Yw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-18T16:00:00+00:00",
       "category": "News",
       "tags": [],
@@ -1167,6 +1099,16 @@
       "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxONGc5akt6bFFtWWw1blNkZ0lKbjZlQjlWMTh2TEl2S01ZSkw4aDRGS3czd09zQW5EcGJNTE9obTAwLVQ0Y1RLZzloSFNja3VaSlNLcTF5S0dlREFoTFBrTHhrTWkwbnh5bHBvUE1rMVNEMHZkNnlUVjRUR2lpQ2FxVDdsZXBkSkRHVHZ3akxMWFpablNTNWZCUjFISGRjS2NMV1RWYmlJUmw1OWRIR095UlhFOTROd0tfVk5McnJ2Umt0TXR3TTBhZmIwWk8yUFY5eFE0T2Q3cTZDWU4yMmlaRVQxM3ZYS21mVlhJMXgwaXkzbFVKM3d4VEd6YzFOTUE2VF9J?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-18T06:32:34+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Gesundheit - tagesschau.de",
+      "summary_de": "Gesundheit &nbsp;&nbsp; tagesschau.de",
+      "source_name": "\"site:tagesschau.de gesundheit\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BSGxpZDU1ZXVFcEVTbzlncjc3NGh0UDd4LTBRdGdrNi1jejliOUJDN1ljUG9nNWVfcFBsVlhrU2ZjVk5ubEd0NFc3ZS11azdobTVIUGI2YTRraDY1aHNiQ05EMGJEekk?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-18T05:30:43+00:00",
       "category": "News",
       "tags": [],
       "type": "News"
@@ -1512,6 +1454,16 @@
       "type": "News"
     },
     {
+      "title": "Datenschutzerklärung für den Instagram-Account der DAK-G - DAK-Gesundheit",
+      "summary_de": "Datenschutzerklärung für den Instagram-Account der DAK-G &nbsp;&nbsp; DAK-Gesundheit",
+      "source_name": "\"site:dak.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOVlMNGVnd0FneDVSRmV0VnduZW1rM0xwdkMzQVlESWRiSmtpcnpmcVcwTnZaTXl4U2ViQ2Vva1lhMUQ4SEdSeVdjNE96dGllZlhxRGsyUHlqdG11bzd2dmRnTi1qbUxKZzljMHZEUUFtSlZmQzBUdzRaRlpBM0d5eUtRT2FXUFFPaUYzb3VTV1FsQWt0SGtlbFJ2V0lxb0VEM0ZqWERn?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-17T01:04:02+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
       "title": "Inhaled corticosteroid/long‐acting β₂‐agonist (ICS/LABA) versus long‐acting β₂‐agonist/long‐acting muscarinic antagonist (LABA/LAMA) and monotherapies for chronic obstructive pulmonary disease (COPD): a systematic review and network meta‐an",
       "summary_de": "Inhaled corticosteroid/long‐acting β₂‐agonist (ICS/LABA) versus long‐acting β₂‐agonist/long‐acting muscarinic antagonist (LABA/LAMA) and monotherapies for chronic obstructive pulmonary disease (COPD): a systematic review and network meta‐an",
       "source_name": "Cochrane Library RSS feed.",
@@ -1602,6 +1554,16 @@
       "type": "News"
     },
     {
+      "title": "Gesundheit - Spiegel",
+      "summary_de": "Gesundheit &nbsp;&nbsp; Spiegel",
+      "source_name": "\"site:spiegel.de gesundheit\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yTFdNc0J1ZXZ6aFphRHpSUERUUlV2bVM4aWlPZHBKUi1RQnUwWWJtQ3FlanlSc2VTMS1UYl8tSFFsZ0xQekowZWdTZWhHZHJM?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-16T10:42:46+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
       "title": "Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55",
       "summary_de": "Ascend Laboratories UK Ltd is recalling the Varenicline product as a precautionary measure due to low dissolution results that were identified during stability testing.",
       "source_name": "Medicines and Healthcare products Regulatory Agency - Activity on GOV.UK",
@@ -1628,6 +1590,16 @@
       "source_url": "https://www.efsa.europa.eu/en/podcast/episode-46-sweet-tooth-what-do-sweeteners-do-us",
       "published_at": "2026-12-16T09:59:44+00:00",
       "category": "Europa",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Alkoholmissbrauch - 866 Jugendliche wegen Alkoholvergiftung in Sachsens Kliniken - Gesundheit - SZ.de - SZ.de",
+      "summary_de": "Alkoholmissbrauch - 866 Jugendliche wegen Alkoholvergiftung in Sachsens Kliniken - Gesundheit - SZ.de &nbsp;&nbsp; SZ.de",
+      "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUndFdTBRMzdsQWNqeUsxSm0wV09WN3Y1OHZjT3dIV21zb2FFZmxpS09VZGFEZWdEMTNJS05TcUVFNnhmSDk5TTBxNmFzcmNrQmZhTVVOYl9rd3h1eUFzMzhpQzFIVlltVDdESDNZM2VSZEZPTkhyTmVSR3VOTER1cW50MDk2SXYzbjJfUUpyS2U2YWZIdGpsTVQ3eWppRDcxRTVGamZHZUZLRWVoeUVXYW5ESFIwcHFabzVEZmZqbXpWVDVkUE1DQ2RvQ09GY0d0MURFbEU4QW9xNnE5X24xbVBjYWJIQTdocHVhRkxlYUFfaEN3NF9MUGFsYw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-16T04:00:23+00:00",
+      "category": "News",
       "tags": [],
       "type": "News"
     },
@@ -1695,7 +1667,7 @@
       "title": "TK-Chef Dr. Jens Baas zur Vorstellung der Kommissionsergebnisse | Die Techniker - Presse & Politik - Techniker Krankenkasse",
       "summary_de": "TK-Chef Dr. Jens Baas zur Vorstellung der Kommissionsergebnisse | Die Techniker - Presse & Politik &nbsp;&nbsp; Techniker Krankenkasse",
       "source_name": "\"site:tk.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1FiTWRtVDkxVGRmQ2JwRzNNSzFiOGZwVVNDRFk5ZDZQbklyaG9FSnBzVjJsNWZFUVhIQXdVSWRJOFc5OTR5dmNibDc2NFNwek9BeEFvWUhxb2pUVEFGbzF4UXE4ZlZ1RzhHU0s3ZV9iOGZIR0MzbjRwRHVqR3ZnMmx4Q0RBZTZGOGtyeTdhWjhHUEpPVko0emFZVzRHaFBQWEIxalVxN1pUT3V1UmRvc21uemM?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1FiTWRtVDkxVGRmQ2JwRzNNSzFiOGZwVVNDRFk5ZDZQbklyaG9FSnBzVjJsNWZFUVhIQXdVSWRJOFc5OTR5dmNibDc2NFNwek9BeEFvWUhxb2pUVEFGbzF4UXE4ZlZ1RzhHU0s3ZV9iOGZIR0MzbjRwRHVqR3ZnMmx4Q0RBZTZGOGtyeTdhWjhHUEpPVko0emFZVzRHaFBQWEIxalVxN1pUT3V1UmRvc21uemM?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-15T14:00:00+00:00",
       "category": "News",
       "tags": [],
@@ -1897,16 +1869,6 @@
       "category": "Studie",
       "tags": [],
       "type": "Studie"
-    },
-    {
-      "title": "Klinik für Geriatrie - HEK",
-      "summary_de": "Klinik für Geriatrie &nbsp;&nbsp; HEK",
-      "source_name": "\"site:hek.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX254VXloUE80Sm1Ta2cyQzhrNFo1Y0stMU4zN1hJSHNONGFaUFQxMjg2eXhjX0NndF9qemVSQ004aHFPb0I4MFJ5VWdTSFpHc2V2MWRNNVJfYXdsZmVJYUowdTc1eUZ0bjk1dExSRklFZUxTVzNuTU9DelFLNXNEY2wzVjdlR1JqRWdqdmZHZFAyZTYxNUJWY0lwa21NRjBMUFNCN1pMdS0xY212Vks0SGlaMUt0NWduQk1UQXNxbGVaMGF2b29kc0ltb3dCNEpQdDRXOGxyRXBEY2xqUE9mWXk5MGQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-12T05:12:16+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
     },
     {
       "title": "Energiekosten in der Radiologie: Die unterschätzten Kostenfallen bei MRT und CT - www.doccheck.com",
@@ -2211,16 +2173,6 @@
       "type": "News"
     },
     {
-      "title": "MEINUNG - DAK-Gesundheit",
-      "summary_de": "MEINUNG &nbsp;&nbsp; DAK-Gesundheit",
-      "source_name": "\"site:dak.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUDNVX0UzX3NEN2RJWFdoczhZQTgyQUN2OW04Z0FNU3F3c1JmV2lxZXYwUUdjUTZtenpmTzdYRXM2MmdfUnR2MUxWXzNCOUZrUkFvRlpHVVpnSHJlOFZoX3dUZXdMRmVnUDRyNjhNSERCMlc5R0gtMXZLeEQ1NkRkblNPcmhuT3BNa1J6WlFKMFA2QkFvbDB4bWx6Zk05VzYzd2dLQmhSdklzSXRhSmU1MWM2YWNnVjZz?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-09T16:14:22+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "CHECKLISTE - DAK-Gesundheit",
       "summary_de": "CHECKLISTE &nbsp;&nbsp; DAK-Gesundheit",
       "source_name": "\"site:dak.de\" - Google News",
@@ -2256,16 +2208,6 @@
       "source_name": "\"site:dak.de\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3pTRFZ4OVFkdDJzOVFaR3dBR1ltV3RSa2VXc09DLWpVTEgyUEI0UHlyb182Q1BKVGNMU3QydDR6NDEyM0xuVml2VWx3YktRdEZCdDNycDdwM1VUOEcxMFBwN2NGS2VuMGloV1R2SzNqWk0yUFFhbnYzUldzWUxQM3JybFZ0aWtwZnJ3dUN1UkJsWl95WkprYVRFckVUeGhGVWthYWJvd1J5M3ktUWZhbWFzaGJsOE1mWUF1b0thRmwwa0xVMEszQks5OXh0NDlsbnpTNg?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-09T16:02:49+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Untitled - DAK-Gesundheit",
-      "summary_de": "Untitled &nbsp;&nbsp; DAK-Gesundheit",
-      "source_name": "\"site:dak.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcjZlRlNOT3JqOUJkX1I4ekFjYXJWU29KQ28wSXJBeDMtVU1aTTRoNkZhYmZZMVBoMXdlQWFPcWp4TU81NlpLNzhaWlFYcmhEU01iSjRtWlBxQkYxNmNjcEwzUG5FRnFXbU9GNE96OHcwOVJaWjFNcUtrMjVtZy1PWEl0TUlLYU00V2RGSWNWSzYzLXY0UVl3a3Rjc0Z0WE5Pem5jaTNRN0dDa0thWWFOcjlXLVhqMXJ4OXVzbTk2dFdiQVRPN1NWWnRZV1JvSEc2Z29xbA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-09T14:55:06+00:00",
       "category": "News",
       "tags": [],
       "type": "News"
@@ -2860,6 +2802,16 @@
       "type": "News"
     },
     {
+      "title": "Ihre Krankenkasse: Für alle gut, für jeden anders | BARMER - Barmer",
+      "summary_de": "Ihre Krankenkasse: Für alle gut, für jeden anders | BARMER &nbsp;&nbsp; Barmer",
+      "source_name": "\"site:barmer.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5tcm9ENWpmNXJxelMxSTdMdnEwT2g2YjZFY3NFYTRORWZMWHRwT2dZYjFWTVFPNFBkOWc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
       "title": "Pflege und Gesundheit: Grüne werfen Koalition Reformstau zulasten Patienten vor - Spiegel",
       "summary_de": "Pflege und Gesundheit: Grüne werfen Koalition Reformstau zulasten Patienten vor &nbsp;&nbsp; Spiegel",
       "source_name": "\"site:spiegel.de gesundheit\" - Google News",
@@ -3346,21 +3298,11 @@
       "type": "News"
     },
     {
-      "title": "Patients Registered at a GP Practice, November 2026",
-      "summary_de": "Data for this publication are extracted each month as a snapshot in time from the Primary Care Registration database within the PDS (Personal Demographics Service) system. This release is an accurate snapshot as at 1 November 2026.Figures are reported by gender and single year of age (SYOA) and five-year age bands (up to age 95+) at GP Practice, Primary Care …",
+      "title": "NHS Talking Therapies Monthly Statistics Including Employment Advisors, Performance September 2026 and Quarter 2 2026/27 data",
+      "summary_de": "This statistical release makes available the most recent NHS Talking Therapies for anxiety and depression monthly data, including activity, waiting times, and outcomes such as recovery.NHS Talking Therapies is run by the NHS in England and offers NICE-approved therapies for treating people with depression or anxiety. This release also includes statistics about NHS Talking Therapies employment advisor services.We hope this …",
       "source_name": "Publication Feed",
-      "source_url": "https://digital.nhs.uk/data-and-information/publications/statistical/patients-registered-at-a-gp-practice/november-2026",
-      "published_at": "2026-11-12T09:31:32+00:00",
-      "category": "Europa",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Provisional Accident and Emergency Quality Indicators for England, September 2026, by provider",
-      "summary_de": "Provisional Accident and Emergency Quality Indicators for England, September 2026, by providerThis publication contains statistics for total time in A&amp;E, time to assessment, time to treatment, attendances where patients left before treatment, and unplanned reattendances within 7 days. It also compares data coverage in ECDS to the emergency monthly situation report (MSitAE) published separately by NHS England. Each report contains …",
-      "source_name": "Publication Feed",
-      "source_url": "https://digital.nhs.uk/data-and-information/publications/statistical/provisional-accident-and-emergency-quality-indicators-for-england/september-2026-by-provider",
-      "published_at": "2026-11-12T09:31:28+00:00",
+      "source_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-monthly-statistics-including-employment-advisors/performance-september-2026-and-quarter-2-2026-27-data",
+      "published_at": "2026-11-13T09:41:35+00:00",
       "category": "Europa",
       "tags": [],
       "type": "News"
