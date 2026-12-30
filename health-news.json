@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-29T21:40:17.806294+00:00",
+  "generated_at": "2026-12-30T04:28:25.102594+00:00",
   "window_days": 42,
-  "count": 286,
+  "count": 294,
   "items": [
+    {
+      "title": "Diagnostic Imaging articles: Update",
+      "summary_de": "",
+      "source_name": "Diagnostic Imaging articles",
+      "source_url": "https://www.diagnosticimaging.com/view/top-five-molecular-imaging-content-2026",
+      "published_at": "2026-12-30T01:58:00+00:00",
+      "category": "Radiologie",
+      "tags": [],
+      "type": "News"
+    },
     {
       "title": "Pflegekosten: Mussten Sie Ihr Eigenheim verkaufen, um die Pflege zu finanzieren? - DIE ZEIT",
       "summary_de": "Pflegekosten: Mussten Sie Ihr Eigenheim verkaufen, um die Pflege zu finanzieren? &nbsp;&nbsp; DIE ZEIT",
@@ -20,6 +30,16 @@
       "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZGgtVmRPaVpsTG91WjNXbXFQa2VhNUJYNnl6MTNFN003T1NHTkRKZGpsVWthVmY5VWY5cjczR0VDYVNuNmwxVGRvOXJ2cHpFcTlXUHpQS3k1MUtqZVRnZlZ0T2NzT2ttX3ZVVkIzaEc3cXoxQU1tVzBXTFcyWTRNWW80Y0gtUEQ2MjFMakpiSkx5b1hUMGgtdkx0WjhuZVBDeWpFQWU3N2VWbk9uTk5OLWRoNGJfamtmcXdSSTZoLVpOUU5heGoyOEdqU2I4aUh0eDJvTGRwaTVzQVZ2cEREenpfbmxDWWtSVlpWRlgteW5pZHFU?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-29T17:49:51+00:00",
       "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Zu einem Lieferengpass gibt es eine neue Mitteilung:",
+      "summary_de": "Typ: &#196;nderungsmeldung Arzneimittel: Rosuvastatin Aristo 5 mg Filmtabletten pU: Aristo Pharma GmbH",
+      "source_name": "RSS-Feed BfArM/PEI(ohne Humanimpfstoffe): Lieferengpassmeldungen",
+      "source_url": "https://anwendungen.pharmnet-bund.de/lieferengpassmeldungen/faces/public/meldungen.xhtml",
+      "published_at": "2026-12-29T17:02:28+00:00",
+      "category": "Wirtschaft",
       "tags": [],
       "type": "News"
     },
@@ -181,16 +201,6 @@
       "source_name": "Pharmazeutische Zeitung online: Nachrichten (RSS)",
       "source_url": "https://www.pharmazeutische-zeitung.de/arnold-uebernimmt-zaeu-praesidentschaft-172991/",
       "published_at": "2026-12-29T10:50:10+00:00",
-      "category": "Wirtschaft",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Zu einem Lieferengpass gibt es eine neue Mitteilung:",
-      "summary_de": "Typ: &#196;nderungsmeldung Arzneimittel: Amsparity pU: Pfizer Europe MA EEIG",
-      "source_name": "RSS-Feed BfArM/PEI(ohne Humanimpfstoffe): Lieferengpassmeldungen",
-      "source_url": "https://anwendungen.pharmnet-bund.de/lieferengpassmeldungen/faces/public/meldungen.xhtml",
-      "published_at": "2026-12-29T10:39:36+00:00",
       "category": "Wirtschaft",
       "tags": [],
       "type": "News"
@@ -480,16 +490,6 @@
       "type": "News"
     },
     {
-      "title": "Gesundheit - Berlin will Eichenprozessionsspinner früher bekämpfen - Wissen - SZ.de - SZ.de",
-      "summary_de": "Gesundheit - Berlin will Eichenprozessionsspinner früher bekämpfen - Wissen - SZ.de &nbsp;&nbsp; SZ.de",
-      "source_name": "\"site:sueddeutsche.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2lMSEJEWjlLWDJuNVBiclhuTHMwRWlmRW5fV1lYQjFVWjVITV9zYk1LOXJGcXBNMFBNU0F4bHA3c1JuUzBqbVhYc2pTbXk4SzVjc0d2Q0dhUE1Rcy1WUTF0LWtqa3NXSzRMM0NhQ3EtUURSbk1zM3pxSEpieGNEb1ZlWlZDNkM3a3hHQzZ3a0ZuRXYtLVBacVI2NmZZRUFiQ1gwRGNvVkdSalMxR2VEem9FV2lOQXlsbmNhakNHNzFqZnc1bHZZcldselBzVEtjekphbmhUa2RoT010S2QyLURGeEhyUQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-28T04:00:16+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "DAK-Gesundheitsreport 2016 - DAK-Gesundheit",
       "summary_de": "DAK-Gesundheitsreport 2016 &nbsp;&nbsp; DAK-Gesundheit",
       "source_name": "\"site:dak.de\" - Google News",
@@ -615,6 +615,16 @@
       "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHJUSmUxWkJkZ1dyWWhWVDc2a1lzZ3RnTzN2UXpCdzRfMG1pZnhCNzZvU0ZFUGdpQlMxZDJOOHRCby1WRGt5ZmJWYmY1NG4wZXNpSlMzVG1Wc2pzZWZJUFN4cjM2LU5SV0J0VXpNR21jS1dvTENuLWgyQVFkeDUtc0JmYlpqSVVlREtEYlBPS3NtVXlobmJOaVF6OXZvaHgyb3JUbw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-26T00:53:40+00:00",
+      "category": "Radiologie",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Radiologie Klinik Stellenangebote in Hattingen (0) - ärztestellen",
+      "summary_de": "Radiologie Klinik Stellenangebote in Hattingen (0) &nbsp;&nbsp; ärztestellen",
+      "source_name": "\"site:aerzteblatt.de radiologie\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdFlabFM4bXNVTzUxT2NiYkFTVE8wSDFKRm5INjdCMzVVVENhdEp3ZWRrRmhCV0ZPdWg5b1FObjJvWWpXMzZHWEdrRnVKUXlIb3hTTlJxNGpIYkhyU0xlTzd1WmJEZkZzSV9LNlE1VFNKQTgyMDJ4amNqV25SSEZtQ2Y3bkxaRmdWbjB2NkJkNHhkMHFnb2I5SVNQTFNRdTg?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-25T14:26:16+00:00",
       "category": "Radiologie",
       "tags": [],
       "type": "News"
@@ -944,16 +954,6 @@
       "type": "News"
     },
     {
-      "title": "Gesundheit, Pflege, Steuern, Rente: Was hat die Bundespolitik 2026 erreicht und was ist liegen geblieben? - tagesschau.de",
-      "summary_de": "Gesundheit, Pflege, Steuern, Rente: Was hat die Bundespolitik 2026 erreicht und was ist liegen geblieben? &nbsp;&nbsp; tagesschau.de",
-      "source_name": "\"site:tagesschau.de gesundheit\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xSEpaR1p2RlpDTGNFdmdRUFU4QU4tVWtGdk84NndXOG8tcXQ2SGl1UmNZdEtIZ1FMdm9vXzJTekFRdU5FMlp4RVMxeEdmX3E0QWkwOC1XWmJ6bGs2ZmhqV0Rvc2F6WXdRTTRKV2h3?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-21T13:08:53+00:00",
-      "category": "Versorgung",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Pflege - HKK",
       "summary_de": "Pflege &nbsp;&nbsp; HKK",
       "source_name": "\"site:hkk.de\" - Google News",
@@ -1254,6 +1254,16 @@
       "source_url": "https://www.gov.uk/guidance/medicines-get-scientific-advice-from-mhra",
       "published_at": "2026-12-17T12:12:21+00:00",
       "category": "Europa",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "DAK Interner Brief auf Standardpapier - DAK-Gesundheit",
+      "summary_de": "DAK Interner Brief auf Standardpapier &nbsp;&nbsp; DAK-Gesundheit",
+      "source_name": "\"site:dak.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPdGVrOUktUXBIUlI5VEZVNHVMZVVPOG5pNUxleG1TZXdGQ2FXcG44OGw0RFdsdnFZeFEySGZuTmNmd1V1djVQVWRxN2tYY1VoM3pJRDJETXJUQ3pQWU9hNkNKTFFTTkVCTWlUUE1sVHJnRmFFOFBDVlhNSXdRdmxvT2FyaDQyT0FCcWxGYTBXUTNYcUpTWEFkUXFoSzVVT3dVbHByTWlpMGRiX0ROcjBPNlBlbFVBTGpFVGl6MTg0eDZDZDVhanN1VjJGOXc4MjJIazYyU254bHhxYk10YndzVVkzc0hTV2M0b2VHS2dmNEt0RUpUaXVtUnpYMEFyQmt6dGhOeVQwSEpOeVFVY1N0NmlabXk3WWpMZkVkbjFNcnN2M0xodkpMXzV3?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-17T12:04:08+00:00",
+      "category": "News",
       "tags": [],
       "type": "News"
     },
@@ -1990,7 +2000,7 @@
       "title": "Untitled - DAK-Gesundheit",
       "summary_de": "Untitled &nbsp;&nbsp; DAK-Gesundheit",
       "source_name": "\"site:dak.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQl96OVNlMGw3dTdlYUxfU1pqUVp6MFNQX0hzUHRVWVdLQVMtMDVfMGdLemI2TXZCamkxR08zSnV2U3padVFDZnN6bTBkVlJYelhiLU5ZeDlKb2V5OVI4MDYxdGxqV2lVa0ZFMXBPVkNvY3FkM2FxSFRPWEtZQkRva3lpZklwbmdjY1hqSkhPdEVRWGlKMGFfUGpNQW5tai0wcEVCZXVfMkpGcHFtaWp6WmpTRWRWQlJnTC0ySHpTeEZZWnlpRVR4WlhrQlhvWFdOeTRjYVJLNTRfZw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQl96OVNlMGw3dTdlYUxfU1pqUVp6MFNQX0hzUHRVWVdLQVMtMDVfMGdLemI2TXZCamkxR08zSnV2U3padVFDZnN6bTBkVlJYelhiLU5ZeDlKb2V5OVI4MDYxdGxqV2lVa0ZFMXBPVkNvY3FkM2FxSFRPWEtZQkRva3lpZklwbmdjY1hqSkhPdEVRWGlKMGFfUGpNQW5tai0wcEVCZXVfMkpGcHFtaWp6WmpTRWRWQlJnTC0ySHpTeEZZWnlpRVR4WlhrQlhvWFdOeTRjYVJLNTRfZw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-09T22:24:55+00:00",
       "category": "News",
       "tags": [],
@@ -2082,16 +2092,6 @@
       "source_name": "\"site:dak.de\" - Google News",
       "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3pTRFZ4OVFkdDJzOVFaR3dBR1ltV3RSa2VXc09DLWpVTEgyUEI0UHlyb182Q1BKVGNMU3QydDR6NDEyM0xuVml2VWx3YktRdEZCdDNycDdwM1VUOEcxMFBwN2NGS2VuMGloV1R2SzNqWk0yUFFhbnYzUldzWUxQM3JybFZ0aWtwZnJ3dUN1UkJsWl95WkprYVRFckVUeGhGVWthYWJvd1J5M3ktUWZhbWFzaGJsOE1mWUF1b0thRmwwa0xVMEszQks5OXh0NDlsbnpTNg?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "published_at": "2026-12-09T16:02:49+00:00",
-      "category": "News",
-      "tags": [],
-      "type": "News"
-    },
-    {
-      "title": "Untitled - DAK-Gesundheit",
-      "summary_de": "Untitled &nbsp;&nbsp; DAK-Gesundheit",
-      "source_name": "\"site:dak.de\" - Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcjZlRlNOT3JqOUJkX1I4ekFjYXJWU29KQ28wSXJBeDMtVU1aTTRoNkZhYmZZMVBoMXdlQWFPcWp4TU81NlpLNzhaWlFYcmhEU01iSjRtWlBxQkYxNmNjcEwzUG5FRnFXbU9GNE96OHcwOVJaWjFNcUtrMjVtZy1PWEl0TUlLYU00V2RGSWNWSzYzLXY0UVl3a3Rjc0Z0WE5Pem5jaTNRN0dDa0thWWFOcjlXLVhqMXJ4OXVzbTk2dFdiQVRPN1NWWnRZV1JvSEc2Z29xbA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "published_at": "2026-12-09T14:55:06+00:00",
       "category": "News",
       "tags": [],
       "type": "News"
@@ -2326,16 +2326,6 @@
       "type": "Studie"
     },
     {
-      "title": "Diagnostic Imaging articles: Update",
-      "summary_de": "",
-      "source_name": "Diagnostic Imaging articles",
-      "source_url": "https://www.diagnosticimaging.com/view/diagnostic-imaging-weekly-scan-november-29-december-5",
-      "published_at": "2026-12-05T22:06:00+00:00",
-      "category": "Radiologie",
-      "tags": [],
-      "type": "News"
-    },
-    {
       "title": "Trump Watch: Essen, Gesundheit, Wohnen in Trumps USA: große Einschnitte ab Januar - Handelsblatt",
       "summary_de": "Trump Watch: Essen, Gesundheit, Wohnen in Trumps USA: große Einschnitte ab Januar &nbsp;&nbsp; Handelsblatt",
       "source_name": "\"site:handelsblatt.com \"Gesundheitspolitik\" ODER Gesundheitswirtschaft\" - Google News",
@@ -2440,6 +2430,16 @@
       "type": "News"
     },
     {
+      "title": "TK-Gesundheitskurssuche - Die Techniker - Techniker Krankenkasse",
+      "summary_de": "TK-Gesundheitskurssuche - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUF1dU9TUjctRGVwWVZyU0stRFloanloa3JUWnowY1ptSi16T09VLWZyOUt2bHNwVExnZzhzamNQUWN6N3FIT1BTRzdVYXBQWjlpMmZBd2tPcGd6cUFHS3M4UlZXSVVRbkh5a1ZidVRlMF9tQ1VIMnIwWFlBSTJyRFpRcXJ3NURZTmxxUEhtV3A2RDE2VE5sVlJUQ1Y?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T12:23:43+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
       "title": "Elsner: Termingarantie richtig und wichtig",
       "summary_de": "Bundesgesundheitsminister Carsten Linnemann will bei dringendem Behandlungsbedarf Facharzttermine innerhalb von sieben Werktagen garantieren. Der vdek begrüßt die Pläne und fordert eine Terminvergabe nach medizinischem Bedarf statt nach Versichertenstatus.",
       "source_name": "vdek - Verband der Ersatzkassen e. V.",
@@ -2456,6 +2456,66 @@
       "source_url": "https://digital.nhs.uk/data-and-information/publications/statistical/national-pulmonary-hypertension-audit/17th-annual-report",
       "published_at": "2026-12-03T11:06:08+00:00",
       "category": "Europa",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "TK-Safe - die elektronische Patientenakte (ePA) in der TK-App - Die Techniker - Techniker Krankenkasse",
+      "summary_de": "TK-Safe - die elektronische Patientenakte (ePA) in der TK-App - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUQ0ZW85MDdWQjA4WFF1Vm42cU5vSzFfUk5HR2syV0QtZmkwTzh2dEVPVGNZLU1pZ28wSXpfZC1fRGZpc2xzdzF0d3hQNmN0VFUyUi02YnpKb01WeHh1NWYyc0ljTm1PVVdDaEF6U3k0XzFqcFVJR3RBQWVoY3VYSkNsZFhqdEhkWmpJS1JhQ29UZlo4YzA4UlBnNURtR1BoeUhiYg?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T10:42:35+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "TK-Doc App - Ihre smarte Online-Sprechstunde - Techniker Krankenkasse",
+      "summary_de": "TK-Doc App - Ihre smarte Online-Sprechstunde &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ2x2NUJfNi1fckZ2T3ZjdlIxckYyRW1KZHRJdDJieVNGWmt1RW1pdGhLUTRnTnZ4b3ZVbEticDdwUk9fc095NHBXNzE3NC1tWExwZk9pZXEtZW5LSk5oTnN2aDh5T2RSTWlNZUNUSy1BRmx0bXF3cnVEUXU1SnFTc2MtTEp0cGRieWk3cWx3RjhKT0pqSXRwYU8xNm1iR2dOQk90NnZR?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T09:58:55+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Anträge und Bescheinigungen hoch- und herunterladen - Die Techniker - Techniker Krankenkasse",
+      "summary_de": "Anträge und Bescheinigungen hoch- und herunterladen - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPenNjcWdZSHBCeC1uXzVRY2o0OGwtOHpuaDd0a05oT1Y4QW9ldFE0REdxcTNRc1RHNFA1OUZxbGd2c19GVEI5YTVsZEdwTW9pRVQzeTdEaUJVR2ktTXZENE5IeVhMWURjOHdZVDNzQ05lWk9lNm5YV3M4U0dMcUkzQ0treXBJLW5lRGxBVzQ2aTZ2RUZVemEzS05Cd25ITUhMZ3BhektNQW9ucDAxUjdxQnlR?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T09:58:52+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "TK-Bonusprogramm: Vorteile sichern durch Fitness und Vorsorge - Die Techniker - Techniker Krankenkasse",
+      "summary_de": "TK-Bonusprogramm: Vorteile sichern durch Fitness und Vorsorge - Die Techniker &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY1dYWk9GZ3h2RTNBempzWFU2THhqT1dPNF9wTTd3QV94OURXTl83NlJhNFZtYU5jQjhVQng1TGI0S0RMUlZiS3NmN1A0eTg4SWNJRkVBQ0dwQVZXdGZGZlVvM2p2RnJISjhfWE8wenlYZHNyTHA4SkJVWjNJcW1uekNRU09ab2FsYUg5MXRST3Vmb2sxLUFV?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T09:58:19+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "Digitale Gesundheit - Techniker Krankenkasse",
+      "summary_de": "Digitale Gesundheit &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRFdVcTkwRHlKUldpbU1YSTdldjZHYUtxbnNmWE5razZiTl9tajgwSTRoTko4WHVZLWpWWGNjU0ptSWU4Q1ZPeXlHdjNCRFcxd25FSkdra3B2Y1VGZm1YcmtjaTVZNGQyN1hZQWczTFExSUlIX2RNRzdUT0JGaExOMA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T09:58:18+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "TK-Gesundheitskurse - Techniker Krankenkasse",
+      "summary_de": "TK-Gesundheitskurse &nbsp;&nbsp; Techniker Krankenkasse",
+      "source_name": "\"site:tk.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2dmN1pDbnpzd0ZaLVJab3dhUXZaNWw3LVl5cFhXdzdIdHBzb0o2bUNFbktFYm1hcnFHaFJrVVAxc2tfOE9RWGJqMU1pQjdqWFpoaU1MQllRVDVsbkszZDJ0X0NpbGxYemRUek91dXM4WmR4ZTI0M3cxUlJWRFBIeA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-03T09:58:14+00:00",
+      "category": "News",
       "tags": [],
       "type": "News"
     },
@@ -2556,6 +2616,16 @@
       "type": "News"
     },
     {
+      "title": "Ihre Krankenkasse: Für alle gut, für jeden anders | BARMER - BARMER",
+      "summary_de": "Ihre Krankenkasse: Für alle gut, für jeden anders | BARMER &nbsp;&nbsp; BARMER",
+      "source_name": "\"site:barmer.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5tcm9ENWpmNXJxelMxSTdMdnEwT2g2YjZFY3NFYTRORWZMWHRwT2dZYjFWTVFPNFBkOWc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "category": "News",
+      "tags": [],
+      "type": "News"
+    },
+    {
       "title": "Pflege und Gesundheit: Grüne werfen Koalition Reformstau zulasten Patienten vor - Spiegel",
       "summary_de": "Pflege und Gesundheit: Grüne werfen Koalition Reformstau zulasten Patienten vor &nbsp;&nbsp; Spiegel",
       "source_name": "\"site:spiegel.de gesundheit\" - Google News",
@@ -2625,6 +2695,16 @@
       "source_url": "https://digital.nhs.uk/data-and-information/publications/statistical/learning-disabilities-health-check-scheme/england-october-2026",
       "published_at": "2026-11-30T11:20:54+00:00",
       "category": "Europa",
+      "tags": [],
+      "type": "News"
+    },
+    {
+      "title": "BARMER Krankenkasse in Bad Kreuznach - BARMER",
+      "summary_de": "BARMER Krankenkasse in Bad Kreuznach &nbsp;&nbsp; BARMER",
+      "source_name": "\"site:barmer.de\" - Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc2JNUkRDM0pKbnRFY1o4T1BhSnNJc1EtT000SDE4dnA2c0tKczNkMGwtcUlKQkR2bjg4UmZEZDNxZlp6d25QOUhwRUt5NG85MkJRc2wteXRfUGJsdlJqemNBUkwzdmMxalpIVkI1YVI0Q2cxRllWM1M1U29pUTVxV01zdHYzZkd4XzZaLWRRMlVrSlNraFNuRDdTeU9NUF9kR3hfZi1xZlRfbzktVDNZLTdKdnZidjlmUGpGUmJGTDliaW83Z2VBSlBOUQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "category": "News",
       "tags": [],
       "type": "News"
     },
